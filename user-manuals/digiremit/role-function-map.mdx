@@ -1,0 +1,403 @@
+---
+title: "Role function map"
+sidebarTitle: "Role function map"
+description: "Configure activities, categories, worksets, roles, and user accounts in DigiRemit using the Role Function Map hierarchy."
+keywords:
+  - "DigiRemit"
+  - "role"
+  - "function"
+  - "permissions"
+  - "user"
+  - "workset"
+  - "activity"
+  - "category"
+---
+
+The Role Function Map category in the DigiRemit admin portal controls how system functions are assigned to users. The model uses a hierarchy: individual actions or screens are **activities**, activities are grouped into **categories** for menu organization, and permission bundles called **worksets** are mapped to **roles**. Users are then assigned a role, which determines what they can see and do in the portal.
+
+## Understanding the hierarchy
+
+- **Activity**: An individual action or screen with a unique URL, for example the **ADD COUNTRY** screen. Every screen in the admin portal is an activity.
+- **Category**: A menu grouping that organizes related activities in the admin portal sidebar.
+- **Workset**: A permission bundle that groups multiple activities together. Worksets make it easier to assign the same set of permissions to many users.
+- **Role**: A named job function (for example, Ops Maker or Ops Checker). Roles are mapped to worksets.
+- **User**: A login account assigned to one role. The role determines the menus, screens, and actions available to that user.
+
+## Add Activity
+
+Use this tool to register a new screen or action as an activity in the system.
+
+<Steps>
+  <Step title="Navigate to Add Activity">
+    In the admin portal menu, open the **Role Function Map** category, then select **Add Activity**.
+  </Step>
+  <Step title="Enter activity details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Activity Name\* | Yes | Name of the activity, for example Add Country. |
+    | Activity Description\* | Yes | Description of what the activity does. |
+    | Activity URL\* | Yes | URL path for the activity. Do not add a forward slash at the beginning. Use the **Check** button to validate the URL. |
+    | Activity Icon\* | Yes | Icon identifier for the activity. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the activity.
+  </Step>
+</Steps>
+
+## Modify Activity
+
+Use this tool to update or deactivate an existing activity.
+
+<Steps>
+  <Step title="Navigate to Modify Activity">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify Activity**.
+  </Step>
+  <Step title="Select and update">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Activity\* | Yes | The activity to modify. |
+    | Is Active Flag\* | Yes | Whether the activity is active. |
+
+    Click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Add Beneficiary Type
+
+Use this tool to create a new beneficiary type.
+
+<Steps>
+  <Step title="Navigate to Add Beneficiary Type">
+    In the admin portal menu, open the **Role Function Map** category, then select **Add Beneficiary Type**.
+  </Step>
+  <Step title="Enter beneficiary type details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Beneficiary Type\* | Yes | The beneficiary type code, for example SELF, INDIVIDUAL, or BUSINESS. |
+    | Beneficiary Type Description\* | Yes | Description of the beneficiary type. |
+    | Is Active Flag\* | Yes | Whether the beneficiary type is active. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the beneficiary type.
+  </Step>
+</Steps>
+
+## Modify Beneficiary Type
+
+Use this tool to update an existing beneficiary type.
+
+<Steps>
+  <Step title="Navigate to Modify Beneficiary Type">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify Beneficiary Type**.
+  </Step>
+  <Step title="Select and update">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Bene Type\* | Yes | The beneficiary type to modify. |
+
+    Click **Submit** to load the record, update the fields, and click **Submit** again to save.
+  </Step>
+</Steps>
+
+## Add Category
+
+Use this tool to create a new menu category.
+
+<Steps>
+  <Step title="Navigate to Add Category">
+    In the admin portal menu, open the **Role Function Map** category, then select **Add Category**.
+  </Step>
+  <Step title="Enter category details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Category Name\* | Yes | Name of the category. |
+    | Category Description\* | Yes | Description of the category. |
+    | Category Icon\* | Yes | Icon identifier for the category. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the category.
+  </Step>
+</Steps>
+
+## Modify Category
+
+Use this tool to update an existing category.
+
+<Steps>
+  <Step title="Navigate to Modify Category">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify Category**.
+  </Step>
+  <Step title="Select and update">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Is Active Flag\* | Yes | Whether the category is active. |
+
+    Click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Add Workset
+
+Use this tool to create a new workset (permission bundle).
+
+<Steps>
+  <Step title="Navigate to Add Workset">
+    In the admin portal menu, open the **Role Function Map** category, then select **Add Workset**.
+  </Step>
+  <Step title="Enter workset details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Workset Name\* | Yes | Name of the workset. |
+    | Workset Description\* | Yes | Description of the workset. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the workset.
+  </Step>
+</Steps>
+
+## Modify Workset
+
+Use this tool to update or deactivate an existing workset.
+
+<Steps>
+  <Step title="Navigate to Modify Workset">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify Workset**.
+  </Step>
+  <Step title="Select and update">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Is Active Flag\* | Yes | Whether the workset is active. |
+
+    Click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Create User
+
+Use this tool to create a new admin portal user account.
+
+<Steps>
+  <Step title="Navigate to Create User">
+    In the admin portal menu, open the **Role Function Map** category, then select **Create User**.
+  </Step>
+  <Step title="Enter user details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Role\* | Yes | The role assigned to the user. |
+    | Login Id\* | Yes | Unique login ID for the user. |
+    | Password\* | Yes | Initial password for the user. |
+    | ReType Password\* | Yes | Re-enter the password to confirm. |
+    | Email Id\* | Yes | Primary email address. |
+    | Alternate Email Id | No | Secondary email address. |
+    | First Name\* | Yes | First name of the user. |
+    | Middle Name | No | Middle name of the user. |
+    | Last Name\* | Yes | Last name of the user. |
+    | Gender\* | Yes | Gender of the user. |
+    | Date of Birth\* | Yes | Date of birth. |
+    | Phone No | No | Phone number. |
+    | Fax | No | Fax number. |
+    | Mobile No\* | Yes | Mobile number. |
+    | Department Name\* | Yes | Department name. |
+    | Department Code\* | Yes | Department code. |
+    | Employee Code | No | Employee code. |
+    | Branch Name | No | Branch name. |
+    | Branch Code | No | Branch code. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to create the user account.
+  </Step>
+</Steps>
+
+## Modify User
+
+Use this tool to update an existing user account.
+
+<Steps>
+  <Step title="Navigate to Modify User">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify User**.
+  </Step>
+  <Step title="Search for the user">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Role\* | Yes | The role of the user. |
+    | Login Id\* | Yes | Login ID of the user to modify. |
+  </Step>
+  <Step title="Submit and update">
+    Click **Submit** to load the user record, then update the editable fields including:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | User Level | No | Access level of the user. |
+    | Is Active\* | Yes | Whether the user account is active. |
+    | Is Locked\* | Yes | Whether the user account is locked. |
+
+    Click **Submit** again to save changes.
+  </Step>
+</Steps>
+
+## Role Creation
+
+Use this tool to create a new role.
+
+<Steps>
+  <Step title="Navigate to Role Creation">
+    In the admin portal menu, open the **Role Function Map** category, then select **Role Creation**.
+  </Step>
+  <Step title="Enter role details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Role Name\* | Yes | Name of the role, for example Ops Maker. |
+    | Role Description\* | Yes | Description of the role. |
+    | Role Type\* | Yes | Type code for the role. Example role types include ADM, SEND, RECV, BRN, and TLR. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to create the role.
+  </Step>
+</Steps>
+
+## Modify Role
+
+Use this tool to update or deactivate an existing role.
+
+<Steps>
+  <Step title="Navigate to Modify Role">
+    In the admin portal menu, open the **Role Function Map** category, then select **Modify Role**.
+  </Step>
+  <Step title="Select and update">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Is Active Flag\* | Yes | Whether the role is active. |
+
+    Click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Role Workset Map
+
+Use this tool to map worksets to a role.
+
+<Steps>
+  <Step title="Navigate to Role Workset Map">
+    In the admin portal menu, open the **Role Function Map** category, then select **Role Workset Map**.
+  </Step>
+  <Step title="Select role and move worksets">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Role\* | Yes | The role to map worksets to. |
+    | Audit Comments\* | Yes | Comments for the audit trail. |
+
+    Use the dual list controls to move worksets between available and assigned:
+
+    - `>` moves the selected workset to the assigned list.
+    - `<` moves the selected workset back to the available list.
+    - `>>` moves all worksets to the assigned list.
+    - `<<` moves all worksets back to the available list.
+    - `^` and `v` reorder worksets in the assigned list.
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the mapping.
+  </Step>
+</Steps>
+
+## Workset Activity Map
+
+Use this tool to assign activities to a workset.
+
+<Steps>
+  <Step title="Navigate to Workset Activity Map">
+    In the admin portal menu, open the **Role Function Map** category, then select **Workset Activity Map**.
+  </Step>
+  <Step title="Select workset and move activities">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Workset\* | Yes | The workset to map activities to. |
+    | Audit Comments\* | Yes | Comments for the audit trail. |
+
+    Use the dual list controls (`>`, `<`, `>>`, `<<`, `^`, `v`) to move activities between available and assigned lists, then click **Submit**.
+  </Step>
+</Steps>
+
+## Category Activity Map
+
+Use this tool to assign activities to a menu category.
+
+<Steps>
+  <Step title="Navigate to Category Activity Map">
+    In the admin portal menu, open the **Role Function Map** category, then select **Category Activity Map**.
+  </Step>
+  <Step title="Select category and move activities">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Category\* | Yes | The category to map activities to. |
+    | Audit Comments\* | Yes | Comments for the audit trail. |
+
+    Use the dual list controls (`>`, `<`, `>>`, `<<`, `^`, `v`) to move activities between available and assigned lists, then click **Submit**.
+  </Step>
+</Steps>
+
+## Recommended setup order for a new admin user
+
+When you need to set up a new admin user from scratch, follow this sequence to avoid missing dependencies:
+
+<Steps>
+  <Step title="Create activities">
+    Register every screen or action the user needs access to using **Add Activity**.
+  </Step>
+  <Step title="Create categories (optional)">
+    If you need new menu groupings, use **Add Category**.
+  </Step>
+  <Step title="Map categories to activities">
+    Use **Category Activity Map** to place activities into menu categories.
+  </Step>
+  <Step title="Create worksets">
+    Use **Add Workset** to create permission bundles.
+  </Step>
+  <Step title="Map worksets to activities">
+    Use **Workset Activity Map** to assign activities to each workset.
+  </Step>
+  <Step title="Create roles">
+    Use **Role Creation** to define job functions such as Ops Maker or Ops Checker.
+  </Step>
+  <Step title="Map roles to worksets">
+    Use **Role Workset Map** to assign worksets to roles.
+  </Step>
+  <Step title="Create the user">
+    Use **Create User** to create the login account and assign the role.
+  </Step>
+</Steps>

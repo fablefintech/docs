@@ -1,0 +1,71 @@
+---
+title: "Developer portal"
+description: "Explore Fable Fintech developer resources, API-first architecture, and integration options."
+sidebarTitle: "Overview"
+keywords:
+  - "developers"
+  - "API"
+  - "SDKs"
+  - "integration"
+  - "webhooks"
+  - "DigiBureau"
+  - "LastMile"
+  - "DigiForex"
+  - "Compliance-as-a-Service"
+  - "Ex-Core"
+---
+
+The Fable Fintech developer portal is your starting point for integrating with our API-driven platform. All Fable products expose programmatic interfaces, which means you can automate transactions, embed payments, and orchestrate cross-product workflows directly from your own systems.
+
+<Note>
+  API and SDK documentation for release 27.1 is being prepared and will be published here.
+</Note>
+
+## What you will find here
+
+When the portal is fully released, the following resources will be available:
+
+- **API reference** - Full endpoint documentation, request and response examples, and authentication guidance at [/developers/api-reference](/developers/api-reference).
+- **SDKs** - Client libraries for supported languages at [/developers/sdks](/developers/sdks).
+- **Integration guides** - Step-by-step walkthroughs for connecting to each product, including recommended integration patterns and security considerations.
+- **Notifications and webhooks** - Event schemas, delivery guarantees, retry logic, and sample payloads for asynchronous updates from Fable platforms.
+
+## How our products expose APIs
+
+Fable platforms are API-driven. What this means for your integration depends on the product you use. The following sections summarize the current state of each product's API surface.
+
+### DigiBureau
+
+[DigiBureau](/products/digibureau) is API-first. Every bureau function, from FX deal booking to compliance checks, is accessible through its API. If you build custom workflows or embed bureau services into your own applications, you interact with DigiBureau programmatically by default.
+
+### Compliance-as-a-Service
+
+[Compliance-as-a-Service](/products/compliance-as-a-service) exposes one unified API across multiple KYC and AML providers. Instead of integrating each provider separately, you send compliance requests to a single endpoint and the platform routes them to the correct backend provider.
+
+### Ex-Core
+
+[Ex-Core](/products/ex-core) offers APIs designed for third-party integration. External systems can connect to Ex-Core to access core platform capabilities such as transaction routing, ledger operations, and partner management.
+
+### LastMile
+
+[LastMile](/products/lastmile) accepts partner transactions through multiple channels: SWIFT messages, direct API calls, Ripple and Stellar network transactions, and file uploads. LastMile can also provide custom APIs on request so that existing partners only need to change their API credentials, not their integration logic.
+
+### DigiForex
+
+[DigiForex](/products/digiforex) accepts transactions through three channels: direct API integration, host-to-host connectivity, and bulk file upload. Choose the channel that matches your payment volume and technical infrastructure.
+
+## Next steps
+
+<Columns cols={3}>
+  <Card title="API reference" icon="book-open" href="/developers/api-reference">
+    Browse planned API areas and endpoint categories.
+  </Card>
+
+  <Card title="SDKs" icon="code" href="/developers/sdks">
+    Learn about supported languages and packages.
+  </Card>
+
+  <Card title="Integrations" icon="plug" href="/implementation/integrations">
+    Read the implementation integration guide for broader architecture guidance.
+  </Card>
+</Columns>

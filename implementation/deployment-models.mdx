@@ -1,0 +1,84 @@
+---
+title: "Deployment models"
+sidebarTitle: "Deployment models"
+description: "SaaS, cloud, on-premise, and multi-tenant Mass Deploy options for Fable platforms."
+keywords:
+  - "deployment"
+  - "SaaS"
+  - "cloud"
+  - "on-premise"
+  - "multi-tenant"
+  - "Mass Deploy"
+---
+
+Fable platforms support four deployment approaches. You choose the model that matches your data residency, security, and commercial requirements.
+
+## Deployment options
+
+<AccordionGroup>
+  <Accordion title="SaaS on Fable infrastructure">
+    The platform runs on Fable's bank-grade infrastructure. You connect via APIs and the admin portal with no infrastructure management on your side.
+
+    This model has been implemented for LastMile at RBL Bank and SBM Bank. DigiForex SaaS is under implementation at Kotak Bank.
+  </Accordion>
+
+  <Accordion title="On-cloud">
+    Implementations are available on Azure. AWS and Azure options are supported for in-country or in-region data residency requirements. This model gives you cloud flexibility while maintaining separation from other Fable tenants.
+  </Accordion>
+
+  <Accordion title="On-premise">
+    The platform is installed within your own data centre or private cloud. This model is suitable for strict regulatory environments or internal security policies that prohibit third-party infrastructure.
+  </Accordion>
+
+  <Accordion title="Multi-tenant Mass Deploy">
+    A parent database hosts shared configuration and child databases are provisioned per bank (Database A, Database B, Database C). This architecture enables a single Fable instance to serve multiple banks efficiently.
+
+    Core modules shared across tenants include:
+
+    - Workflow management
+    - Payment methods
+    - Video KYC
+    - Compliance module
+    - Operations module
+    - AML integration
+    - Customer notifications
+    - Analytics module
+    - Licensed partners
+    - FX module
+    - Margin and limit configuration
+    - Disbursement network
+
+    Each bank still receives a dedicated instance, integration layer, and front end (CSS per bank for branding). Bank-specific integrations include accounting entries, disbursement, SWIFT Alliance, account validation, single sign-on, and account debit.
+  </Accordion>
+</AccordionGroup>
+
+## Commercial model
+
+The Mass Deploy and SaaS models minimise upfront capital expenditure. Pricing is based on a pay-per-transaction operating expense model, so costs scale with actual transaction volume rather than fixed licence fees.
+
+## Target clusters
+
+Mass Deploy is designed for specific banking clusters:
+
+- US community banks and credit unions
+- Indian public sector banks
+- West Africa (8 countries, single currency and central bank)
+- Indo-China and South-East Asia
+- GCC (Gulf Cooperation Council)
+- Central and Eastern Europe
+
+## Deployment model comparison
+
+| Aspect | SaaS | On-cloud | On-premise |
+| --- | --- | --- | --- |
+| Infrastructure owner | Fable | Your cloud account | Your data centre |
+| Data residency options | Confirm with Fable | In-country or in-region on Azure or AWS | Fully within your perimeter |
+| Deployment speed | Fastest | Moderate | Requires infrastructure readiness |
+| Ongoing management | Fable managed | Shared (your cloud, Fable application) | Your IT team |
+| Upfront cost | Minimal capex | Confirm with Fable | Higher capex |
+| Custom branding | Admin portal CSS | Admin portal CSS | Full control |
+| Example implementations | LastMile at RBL Bank, SBM Bank; DigiForex at Kotak Bank (under implementation) | Confirm with Fable | Confirm with Fable |
+
+<Note>
+  Confirm specific SLAs, data residency certifications, and network requirements with the Fable delivery team before finalising your deployment model.
+</Note>

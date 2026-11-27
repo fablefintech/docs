@@ -1,0 +1,198 @@
+---
+title: "Transaction masters"
+sidebarTitle: "Transaction masters"
+description: "Manage transaction-related reference data in DigiRemit, including sender-to-beneficiary relationships, source of funds, and beneficiary bank field mappings."
+keywords:
+  - "DigiRemit"
+  - "transaction"
+  - "master"
+  - "relationship"
+  - "source of fund"
+  - "bank map"
+---
+
+The Transaction Related Master category in the DigiRemit admin portal maintains reference data that supports transaction booking, compliance, and KYC workflows. You configure sender-to-beneficiary relationships, source of fund types, and beneficiary bank field rules per group and country.
+
+## Add Relationship
+
+Use this tool to create a new relationship type between a sender and a beneficiary (for example, father, mother, spouse, friend, or business partner).
+
+<Steps>
+  <Step title="Navigate to Add Relationship">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Add Relationship**.
+  </Step>
+  <Step title="Enter relationship details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Relationship\* | Yes | The relationship name or code. |
+    | Relationship Value\* | Yes | The display value for the relationship. |
+    | Is Country Specific? | No | Checkbox to indicate whether the relationship applies only to a specific country. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the relationship.
+  </Step>
+</Steps>
+
+## Modify Relationship
+
+Use this tool to update an existing relationship.
+
+<Steps>
+  <Step title="Navigate to Modify Relationship">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Modify Relationship**.
+  </Step>
+  <Step title="Select the relationship">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Relationship\* | Yes | The relationship to modify. |
+    | Is Country Specific? | No | Checkbox indicating whether the relationship is country-specific. |
+  </Step>
+  <Step title="Submit and update">
+    Click **Submit** to load the record, then update the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Relationship\* | Yes | The relationship name or code. |
+    | Relationship Value\* | Yes | The display value. |
+    | Is Active Flag\* | Yes | Whether the relationship is active. |
+
+    Click **Submit** again to save changes.
+  </Step>
+</Steps>
+
+## Add Source of Fund
+
+Use this tool to create a source of fund entry. Source of fund data is used for compliance and KYC, regulatory reporting, and risk assessment.
+
+<Steps>
+  <Step title="Navigate to Add Source of Fund">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Add Source of Fund**.
+  </Step>
+  <Step title="Enter source of fund details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Group\* | Yes | The business group. |
+    | Source Fund Id\* | Yes | Unique identifier for the source of fund. |
+    | Display Name\* | Yes | Display name shown in the UI. |
+    | Display Order\* | Yes | Order in which the source appears in lists. |
+    | isActive\* | Yes | Whether the source of fund is active. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the source of fund.
+  </Step>
+</Steps>
+
+## Modify Source of Funds
+
+Use this tool to review and update existing source of fund records.
+
+<Steps>
+  <Step title="Navigate to Modify Source of Funds">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Modify Source of Funds**.
+  </Step>
+  <Step title="Select the group">
+    Complete the field:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Group\* | Yes | The business group. |
+  </Step>
+  <Step title="Submit and update">
+    Click **Submit** to load the grid. The grid includes the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Source Of Fund Id | Identifier for the source of fund. |
+    | Source Of Fund Desc | Description of the source of fund. |
+    | Display Order | Order in which the source appears. |
+    | Is Active | Whether the record is active. |
+
+    Update the fields as needed and click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Group Country Bank Map
+
+Use this tool to configure beneficiary bank fields for a group and country. This controls which fields are collected for a beneficiary bank account and whether they are mandatory.
+
+<Steps>
+  <Step title="Navigate to Group Country Bank Map">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Group Country Bank Map**.
+  </Step>
+  <Step title="Select group and country">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Country | No | The country for which the bank fields are configured. |
+  </Step>
+  <Step title="Enter bank field details">
+    Complete the fields for the beneficiary bank field:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Label\* | Yes | UI label for the field. |
+    | Column Name\* | Yes | Database column name, for example accountNo. |
+    | Is Mandatory\* | Yes | Whether the field is mandatory. |
+    | Validation\* | Yes | Validation rule for the field. |
+    | Min Length\* | Yes | Minimum allowed length. |
+    | Max Length\* | Yes | Maximum allowed length. |
+    | Default Value | No | Default value for the field. |
+    | Show / hide option\* | Yes | Whether the field is shown or hidden. |
+    | API Name | No | API name to use if the field is populated from a drop-down. |
+    | Validation Expression\* | Yes | Regular expression or validation expression for the field. |
+    | Is Active\* | Yes | Whether the field mapping is active. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the bank field mapping.
+  </Step>
+</Steps>
+
+## Modify Group Country Bank Map
+
+Use this tool to update existing beneficiary bank field mappings.
+
+<Steps>
+  <Step title="Navigate to Modify Group Country Bank Map">
+    In the admin portal menu, open the **Transaction Related Master** category, then select **Modify Group Country Bank Map**.
+  </Step>
+  <Step title="Select group and country">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Country\* | Yes | The country. |
+  </Step>
+  <Step title="Submit and update">
+    Click **Submit** to load the grid. The grid includes the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Label | UI label for the field. |
+    | Column Name (display) | Database column name. |
+    | Is Mandatory | Whether the field is mandatory. |
+    | Validation | Validation rule. |
+    | Min/Max Length | Minimum and maximum lengths. |
+    | Default Value | Default value for the field. |
+    | Show / hide option | Whether the field is shown or hidden. |
+    | Is Active | Whether the mapping is active. |
+    | Api Name | API name for drop-down population. |
+    | Validation Expresion | Validation expression. |
+
+    Update the fields as needed and click **Submit** to save changes. You can also export the view list to Excel (.xlsx).
+  </Step>
+</Steps>
+
+<Info>
+  The grid column label is **Validation Expresion** (as shown in the UI). The label includes the original spelling used in the admin portal.
+</Info>

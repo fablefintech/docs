@@ -27,123 +27,120 @@
     }
   },
   "navigation": {
-    "tabs": [
+    "versions": [
       {
-        "tab": "Documentation",
-        "groups": [
+        "version": "27.1",
+        "default": true,
+        "tabs": [
           {
-            "group": "Get Started",
-            "pages": [
-              "introduction",
-              "quickstart",
-              "authentication"
+            "tab": "Home",
+            "icon": "house",
+            "groups": [
+              {
+                "group": "Get started",
+                "pages": [
+                  "index",
+                  "platform-overview"
+                ]
+              },
+              {
+                "group": "Products",
+                "pages": [
+                  "products/digiremit",
+                  "products/lastmile",
+                  "products/digiforex",
+                  "products/bizpay",
+                  "products/digibureau",
+                  "products/ex-core",
+                  "products/ai-payment-router",
+                  "products/compliance-as-a-service"
+                ]
+              }
             ]
           },
           {
-            "group": "Products",
-            "pages": [
-              "products/digiremit",
-              "products/digiforex",
-              "products/lastmile",
-              "products/bizpay",
-              "products/digibureau",
-              "products/ex-core",
-              "products/connectx"
+            "tab": "User manuals",
+            "icon": "book-open",
+            "groups": [
+              {
+                "group": "DigiRemit admin portal",
+                "pages": [
+                  "user-manuals/digiremit/overview",
+                  "user-manuals/digiremit/account-settings",
+                  "user-manuals/digiremit/country-currency-setup",
+                  "user-manuals/digiremit/group-corridor-mapping",
+                  "user-manuals/digiremit/fx-margin-maker",
+                  "user-manuals/digiremit/fx-margin-checker",
+                  "user-manuals/digiremit/mis-reports",
+                  "user-manuals/digiremit/purpose-master",
+                  "user-manuals/digiremit/transaction-masters",
+                  "user-manuals/digiremit/role-function-map",
+                  "user-manuals/digiremit/promo-module"
+                ]
+              }
             ]
           },
           {
-            "group": "Core Concepts",
-            "pages": [
-              "concepts/corridors-and-channels",
-              "concepts/compliance-and-kyc",
-              "concepts/transaction-lifecycle",
-              "concepts/fx-and-rates"
+            "tab": "Implementation",
+            "icon": "rocket",
+            "groups": [
+              {
+                "group": "Implementation guide",
+                "pages": [
+                  "implementation/overview",
+                  "implementation/deployment-models",
+                  "implementation/architecture",
+                  "implementation/multi-country-orchestration",
+                  "implementation/integrations",
+                  "implementation/digiremit-configuration-sequence"
+                ]
+              }
             ]
           },
           {
-            "group": "Integrations",
-            "pages": [
-              "integrations/overview",
-              "integrations/fund-collection",
-              "integrations/fund-delivery",
-              "integrations/kyc-compliance"
+            "tab": "Release notes",
+            "icon": "clipboard-list",
+            "groups": [
+              {
+                "group": "Release notes",
+                "pages": [
+                  "release-notes/overview",
+                  "release-notes/27-1"
+                ]
+              }
             ]
           },
           {
-            "group": "Guides",
-            "pages": [
-              "guides/onboarding",
-              "guides/sending-a-remittance",
-              "guides/bulk-processing",
-              "guides/fx-deal-booking",
-              "guides/webhooks"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "groups": [
-          {
-            "group": "Overview",
-            "pages": [
-              "api-reference/overview",
-              "api-reference/authentication",
-              "api-reference/errors"
+            "tab": "Collaterals",
+            "icon": "folder-open",
+            "groups": [
+              {
+                "group": "Product collaterals",
+                "pages": [
+                  "collaterals/company-overview",
+                  "collaterals/digiremit-inward-brief"
+                ]
+              },
+              {
+                "group": "Case studies",
+                "pages": [
+                  "collaterals/case-studies/kcb-bank-kenya"
+                ]
+              }
             ]
           },
           {
-            "group": "Remittance",
-            "pages": [
-              "api-reference/remittance/create-transaction",
-              "api-reference/remittance/get-transaction",
-              "api-reference/remittance/cancel-transaction",
-              "api-reference/remittance/transaction-status"
-            ]
-          },
-          {
-            "group": "FX & Rates",
-            "pages": [
-              "api-reference/fx/get-rate",
-              "api-reference/fx/book-deal",
-              "api-reference/fx/deal-utilization"
-            ]
-          },
-          {
-            "group": "Compliance",
-            "pages": [
-              "api-reference/compliance/kyc-verification",
-              "api-reference/compliance/aml-screening",
-              "api-reference/compliance/sanctions-check"
-            ]
-          },
-          {
-            "group": "Webhooks",
-            "pages": [
-              "api-reference/webhooks/overview",
-              "api-reference/webhooks/events"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "SDKs",
-        "groups": [
-          {
-            "group": "Client Libraries",
-            "pages": [
-              "sdks/overview",
-              "sdks/javascript",
-              "sdks/python",
-              "sdks/java"
-            ]
-          },
-          {
-            "group": "Code Examples",
-            "pages": [
-              "sdks/examples/send-remittance",
-              "sdks/examples/bulk-upload",
-              "sdks/examples/fx-booking"
+            "tab": "Developer portal",
+            "icon": "code",
+            "groups": [
+              {
+                "group": "Developer portal",
+                "pages": [
+                  "developers/overview",
+                  "developers/api-reference",
+                  "developers/sdks"
+                ]
+              }
             ]
           }
         ]

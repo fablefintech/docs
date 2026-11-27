@@ -1,0 +1,127 @@
+---
+title: "Purpose master"
+sidebarTitle: "Purpose master"
+description: "Maintain remittance purpose codes, group purpose mappings, and sub-purpose configurations in DigiRemit."
+keywords:
+  - "DigiRemit"
+  - "purpose"
+  - "purpose code"
+  - "group purpose"
+  - "sub purpose"
+  - "master"
+---
+
+The Purpose Master category in the DigiRemit admin portal configures the transaction purpose codes that senders select when booking a remittance. A purpose identifies why money is being sent (for example, family maintenance, education, or medical expenses). You can create purpose codes, map them to groups and countries, and define sub-purpose rules including beneficiary types, account types, and declaration requirements.
+
+<Info>
+  The menu label in the admin portal is **Purpose Masters tools**. It contains the options: Add Purpose Map, Group purpose, and Modify group purpose.
+</Info>
+
+## Add Purpose
+
+Use this tool to create a new purpose code.
+
+<Steps>
+  <Step title="Navigate to Add Purpose Map">
+    In the admin portal menu, open the **Purpose Masters tools** category, then select **Add Purpose Map**.
+  </Step>
+  <Step title="Enter purpose details">
+    Complete the fields on the screen:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group the purpose belongs to. |
+    | Select Country Code\* | Yes | The country code for which the purpose is valid. |
+    | Purpose Code\* | Yes | Unique code for the purpose, for example S00001. |
+    | Purpose Name\* | Yes | Name of the purpose, for example Family Maintenance. |
+    | Purpose Description | No | Detailed description of the purpose. |
+    | Display Name\* | Yes | Display name shown in the customer-facing UI. You can tick **Same as Purpose Name** to auto-fill this field. |
+    | Is Sub Purpose Define\* | Yes | Whether sub-purposes are defined for this purpose. |
+    | Is Active Flag\* | Yes | Whether the purpose is active. |
+    | Other Purpose | No | Additional purpose information. |
+  </Step>
+  <Step title="Submit, view, or modify">
+    Click **Submit** to save the purpose. You can also click **View** to list existing purposes or **Modify** to update an existing record.
+  </Step>
+</Steps>
+
+## Modify Purpose Master
+
+Use this tool to update an existing purpose code.
+
+<Steps>
+  <Step title="Navigate to Modify group purpose">
+    In the admin portal menu, open the **Purpose Masters tools** category, then select **Modify group purpose**.
+  </Step>
+  <Step title="Select the purpose">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Country Code\* | Yes | The country code. |
+    | Select Purpose Code\* | Yes | The purpose code to modify. |
+  </Step>
+  <Step title="Submit and update">
+    Click **Submit** to load the record. The **Purpose Code** is shown read-only. Update the editable fields as needed. You can tick the checkbox **Same as Document** to auto-fill the display name, then click **Submit** to save changes.
+  </Step>
+</Steps>
+
+## Group Purpose
+
+Use this tool to map a purpose and sub-purpose to a group with additional rules such as beneficiary type, account type, RBI purpose, and declaration requirements.
+
+<Steps>
+  <Step title="Navigate to Group purpose">
+    In the admin portal menu, open the **Purpose Masters tools** category, then select **Group purpose**.
+  </Step>
+  <Step title="Select the purpose and sub-purpose">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Purpose Code\* | Yes | The purpose code to map. |
+    | Select Sub Purpose\* | Yes | The sub-purpose to map. |
+  </Step>
+  <Step title="Configure the mapping row">
+    A mapping row appears with the following fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Bene Type | No | Type of beneficiary allowed for this purpose mapping. |
+    | Select Account Type | No | Allowed account type for the beneficiary. |
+    | Select RBI Purpose | No | RBI purpose code mapping. |
+    | Is Declaration Required | No | Whether a declaration is required for this purpose. |
+    | Declaration Page Name | No | Name of the declaration page to display if a declaration is required. |
+
+    Click **\+** to add a new mapping row. Click **-** to remove a mapping row.
+  </Step>
+  <Step title="Submit, view, or modify">
+    Click **Submit** to save the group purpose mapping. You can also click **View** to list existing mappings or **Modify** to update an existing mapping.
+  </Step>
+</Steps>
+
+## Modify Group Purpose Map
+
+Use this tool to update an existing group purpose mapping.
+
+<Steps>
+  <Step title="Navigate to Modify group purpose">
+    In the admin portal menu, open the **Purpose Masters tools** category, then select **Modify group purpose**.
+  </Step>
+  <Step title="Select the mapping">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Select Receiving Country Currency\* | Yes | The receiving country-currency pair. |
+    | Select Receiving Agent\* | Yes | The receiving agent. |
+    | Select Purpose Code\* | Yes | The purpose code. |
+    | Select Sub Purpose\* | Yes | The sub-purpose. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to load the mapping record, update the fields as needed, and click **Submit** again to save.
+  </Step>
+</Steps>

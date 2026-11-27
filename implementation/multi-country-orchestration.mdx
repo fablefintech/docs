@@ -1,0 +1,129 @@
+---
+title: "Multi-country orchestration"
+sidebarTitle: "Multi-country"
+description: "Hub-and-spoke architecture for rolling out Fable platforms across multiple countries from a central instance."
+keywords:
+  - "multi-country"
+  - "orchestration"
+  - "hub and spoke"
+  - "regional rollout"
+  - "group platform"
+---
+
+Banks and fintechs operating across multiple jurisdictions need consistent processes, centralised control, and local compliance. The Fable hub-and-spoke model delivers this through a single group standard instance connected to country-specific spokes. This approach was designed for KCB Bank's six-country footprint in East Africa and is described generically here so other institutions can evaluate the same pattern. For more context, see the [KCB Bank Kenya case study](/collaterals/case-studies/kcb-bank-kenya).
+
+## Hub: centralised shared services
+
+The hub is a centralised platform that hosts shared services, orchestration logic, and integration endpoints. Each country connects as a spoke rather than running an independent stack.
+
+### What the hub provides
+
+- One-time integration to international networks: SWIFT, Mastercard Move, TerraPay, MoneyGram
+- Central FX rate publishing with margin and limit management pushed to country front ends
+- A single rules engine for sanctions, screening, compliance, and approval queues
+- An intelligent routing engine per corridor
+- Automated onboarding with configurable KYC and KYB per country
+- Shared tools for data transfer, document transfer and linking, and authentication or user access management
+- Links to existing internal systems (accounting, core banking, treasury)
+- Country-specific options for onboarding flows, FX rates, purposes, rules, and security settings
+- Invoice generation and autopay
+- Tax handling per jurisdiction
+- Transaction limits, compliance rules, and regulatory reporting tailored per country
+- Management reporting, accounting entries, account debit, balance enquiry, recon info, and settlement across all spokes
+
+## Spokes: country-level operations
+
+Each spoke handles its own local landscape while inheriting shared services from the hub.
+
+- Local inbound and outbound processing
+- Domestic clearing and settlement
+- Local regulations and tax rules
+- Local currency requirements
+- Local reporting formats and schedules
+
+## Orchestration layer
+
+The orchestration layer coordinates hub services with spoke requirements. It routes transactions, applies the correct country rules, publishes rates, and ensures data flows between central and local systems without point-to-point complexity.
+
+### Automated onboarding
+
+- Configurable KYC and KYB rules per country
+- Central approval queues with local escalation paths
+
+### FX and pricing
+
+- Central rate publishing from treasury or external feeds
+- Margins and limits pushed to country front ends
+- Local override capability where regulations require it
+
+### Compliance and routing
+
+- Single rules engine for sanctions and screening
+- Intelligent routing per corridor based on cost, speed, partner availability, and regulatory constraints
+
+## Problems with traditional per-country architecture
+
+Running independent instances per country creates friction:
+
+- Heavy investment in duplicated infrastructure and integrations
+- Point-to-point integrations that are brittle and expensive to maintain
+- Inconsistent processes across markets
+- Slower rollout for new corridors or products
+- Fragmented customer experience across countries
+
+## Benefits of hub-and-spoke orchestration
+
+- Shared infrastructure reduces total cost of ownership
+- One integration to each network instead of one per country
+- Consent and compliance rules propagated from a single engine
+- Faster rollout: add a new country by configuring a spoke rather than building a new stack
+- Unified management reporting and analytics across the group
+- Local flexibility preserved for regulations, currencies, tax, and domestic clearing
+
+## Architecture diagram
+
+```mermaid
+flowchart TB
+    subgraph Hub["Hub: group standard instance"]
+        H1[FX rate publishing]
+        H2[Sanctions & compliance engine]
+        H3[Approval queues]
+        H4[Intelligent routing engine]
+        H5[Partner integrations: SWIFT, Mastercard Move, TerraPay, MoneyGram]
+        H6[Analytics & reporting]
+    end
+
+    subgraph SpokeA["Spoke A: Country 1"]
+        A1[Local onboarding]
+        A2[Local clearing & settlement]
+        A3[Local reporting]
+        A4[Domestic delivery]
+    end
+
+    subgraph SpokeB["Spoke B: Country 2"]
+        B1[Local onboarding]
+        B2[Local clearing & settlement]
+        B3[Local reporting]
+        B4[Domestic delivery]
+    end
+
+    subgraph SpokeC["Spoke C: Country 3"]
+        C1[Local onboarding]
+        C2[Local clearing & settlement]
+        C3[Local reporting]
+        C4[Domestic delivery]
+    end
+
+    H1 --> A1
+    H1 --> B1
+    H1 --> C1
+    H2 --> A1
+    H2 --> B1
+    H2 --> C1
+    H4 --> A4
+    H4 --> B4
+    H4 --> C4
+    A1 --> H3
+    B1 --> H3
+    C1 --> H3
+```

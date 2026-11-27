@@ -1,0 +1,71 @@
+---
+title: "Account settings"
+sidebarTitle: "Account settings"
+description: "Change your admin portal password and manage customer account status in DigiRemit."
+keywords:
+  - "DigiRemit"
+  - "account"
+  - "password"
+  - "settings"
+  - "customer"
+---
+
+The Account Setting category in the DigiRemit admin portal contains two tools: **Change Password** and **Customer Account**. Change Password lets you update your own login credentials. Customer Account lets you temporarily disable or re-enable user accounts without deleting them, which is useful when a user is on extended leave, there is a security concern, or a policy violation needs to be enforced.
+
+## Change Password
+
+Use this tool to update your admin portal password.
+
+<Steps>
+  <Step title="Navigate to Change Password">
+    In the admin portal menu, open the **Account Setting** category, then select **Change Password**.
+  </Step>
+  <Step title="Enter your current and new passwords">
+    Complete the fields on the screen:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Old Password\* | Yes | Your current admin portal password. |
+    | New Password\* | Yes | Your new password. Must contain at least one special character, one uppercase letter, one number, and be at least 8 characters long. |
+    | Confirm Password\* | Yes | Re-enter the new password to confirm. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the new password. The system validates that Old Password matches your current credentials and that New Password and Confirm Password are identical.
+  </Step>
+</Steps>
+
+<Warning>
+  If the new password does not meet the complexity rules, the submission is rejected. Ensure your password includes at least one special character, one uppercase letter, one number, and is at least 8 characters long.
+</Warning>
+
+## Customer Account
+
+Use this tool to disable or re-enable an existing user account. Disabling an account prevents login without removing the account record, so it can be restored later.
+
+<Steps>
+  <Step title="Navigate to Customer Account">
+    In the admin portal menu, open the **Account Setting** category, then select **Customer Account**.
+  </Step>
+  <Step title="Search for the account">
+    Select the **Role Type**\* and **Login ID**\*, then click **Submit**. The account details display on the screen.
+  </Step>
+  <Step title="Update account status">
+    Select the checkbox next to the account, then set the desired fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Is Active | Yes | Choose **Yes** to enable the account or **No** to disable it. |
+    | Is Locked | No | Indicates whether the account is locked. |
+    | Is Dormant | No | Indicates whether the account is dormant. |
+    | Force Change Password | No | When set, the user must change their password at the next login. |
+    | Your Comments | No | Enter a reason or note for the status change. |
+    | Is Deleted | Yes | Choose **Yes** to flag the account as deleted, or **No** to keep it. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to apply the status change. You can also use this tool to re-enable a previously disabled account by setting **Is Active** back to **Yes**.
+  </Step>
+</Steps>
+
+<Tip>
+  Use **Customer Account** for temporary holds, such as extended leave or security reviews, rather than permanently deleting records. For permanent removal, set **Is Deleted** to **Yes** after following your organization's policy.
+</Tip>

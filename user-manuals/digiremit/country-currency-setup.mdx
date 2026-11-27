@@ -1,0 +1,274 @@
+---
+title: "Country and currency setup"
+sidebarTitle: "Country and currency"
+description: "Configure country, state, city, currency, and send and delivery mode masters in DigiRemit."
+keywords:
+  - "DigiRemit"
+  - "country"
+  - "currency"
+  - "state"
+  - "city"
+  - "send mode"
+  - "delivery mode"
+---
+
+The Country and Currency Set Up module configures the master data that other modules depend on. You must define countries, currencies, states, cities, send modes, delivery modes, and the mappings between them before you can create corridors or configure pricing. All field names and descriptions match the DigiRemit admin portal UI.
+
+## Add Country
+
+Use this tool to create a new country record.
+
+<Steps>
+  <Step title="Navigate to Add Country">
+    In the admin portal menu, open the **Country & Currency Set Up** category, then select **Add Country**.
+  </Step>
+  <Step title="Enter country details">
+    Complete the fields on the **ADD COUNTRY** screen:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Name\* | Yes | Full name of the country. |
+    | Country Code\* | Yes | Short country code. |
+    | ISO Code 3 Digits\* | Yes | Three-digit ISO country code. |
+    | Numeric Code\* | Yes | Numeric country code. |
+    | Mobile Numeric Code\* | Yes | Mobile numeric code for the country. |
+    | Minimum Mobile Number Length\* | Yes | Minimum length for a mobile number in this country. |
+    | Maximum Mobile Number Length\* | Yes | Maximum length for a mobile number in this country. |
+    | Postal Code Type\* | Yes | Type of postal code used in the country. |
+    | Minimum Postal Code Length\* | Yes | Minimum length for a postal code. |
+    | Maximum Postal Code Length\* | Yes | Maximum length for a postal code. |
+    | DisplayOrder\* | Yes | Display order for listing the country. |
+    | Time Zone\* | Yes | Time zone for the country. |
+    | Nationality\* | Yes | Nationality associated with the country. |
+    | Is Active\* | Yes | Whether the country is active. |
+    | Is Negative Country Flag\* | Yes | Flag to mark the country as negative. |
+    | Citizenship | No | Citizenship information. |
+    | Show Phone Code\* | Yes | Whether to show the phone code. |
+    | Minimum Phone Number Length\* | Yes | Minimum length for a phone number. |
+    | Maximum Phone Number Length\* | Yes | Maximum length for a phone number. |
+    | Business Grading | No | Business grading for the country. |
+    | Risk Score\* | Yes | Risk score assigned to the country. |
+    | Area/Zone | No | Area or zone classification. |
+    | Continent\* | Yes | Continent the country belongs to. |
+    | Remit Type\* | Yes | Type of remittance supported for the country. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the country.
+  </Step>
+</Steps>
+
+### View and modify country records
+
+- Click **View** to list existing country records. The list includes a **Search** field and **First**, **Previous**, page numbers, **Next**, and **Last** pagination.
+- Click **Modify** to open the **MODIFY COUNTRY** screen. Select a country and update its fields. **Country Code** is displayed read-only, and **Phone Code** is shown instead of **Mobile Numeric Code**. **Remit Type** is not available on the modify screen. Click **Submit** to save changes.
+
+## Modify Country
+
+This is the modify mode of the country record. Select **Country**\*, click **Submit**, and the same fields appear with **Country Code** read-only, **Phone Code** in place of **Mobile Numeric Code**, and without **Remit Type**. After editing, click **Submit** to save. You can also click **Add** to switch back to add mode.
+
+## Add State
+
+Use this tool to create a state or province within a country.
+
+<Steps>
+  <Step title="Navigate to Add State">
+    In the admin portal menu, open the **Country & Currency Set Up** category, then select **Add State**.
+  </Step>
+  <Step title="Enter state details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Country\* | Yes | Choose the country the state belongs to. |
+    | State\* | Yes | Name of the state or province. |
+    | State Code\* | Yes | Code for the state. |
+    | State Code 1 to 5 | No | Additional state codes (1 through 5). |
+    | TimeZone | No | Time zone for the state. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the state.
+  </Step>
+</Steps>
+
+## Modify State
+
+Use this tool to update existing states.
+
+<Steps>
+  <Step title="Navigate to Modify State">
+    In the admin portal menu, select **Modify State**.
+  </Step>
+  <Step title="Load states">
+    Select **Country**\*, then click **Submit**. A grid appears with columns: **Select All**, **state**, **stateCode** (display-only), **stateCode1** to **stateCode5**, **timeZone**, and **Is Active**.
+  </Step>
+  <Step title="Select and submit">
+    Select the checkbox for the states you want to update, adjust values as needed, and click **Submit**.
+  </Step>
+</Steps>
+
+## Add City
+
+Use this tool to create a city within a state.
+
+<Steps>
+  <Step title="Navigate to Add City">
+    In the admin portal menu, open the **Country & Currency Set Up** category, then select **Add City**.
+  </Step>
+  <Step title="Select country and state">
+    Select **Country**\*, click **Submit**, then select **State**\*.
+  </Step>
+  <Step title="Enter city details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | City\* | Yes | Name of the city. |
+    | City Code\* | Yes | Code for the city. |
+    | City Code 1 to 5 | No | Additional city codes (1 through 5). |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the city.
+  </Step>
+</Steps>
+
+## Modify City
+
+Use this tool to update existing cities.
+
+<Steps>
+  <Step title="Navigate to Modify City">
+    In the admin portal menu, select **Modify City**.
+  </Step>
+  <Step title="Load city">
+    Select **Country**\*, **State**\*, and **City**\*, then click **Submit**.
+  </Step>
+  <Step title="Update fields">
+    Update **City Code**, **City Code1** to **City Code5**, or **Is Active**, then click **Submit**.
+  </Step>
+</Steps>
+
+## Add Currency
+
+Use this tool to create a currency record.
+
+<Steps>
+  <Step title="Navigate to Add Currency">
+    In the admin portal menu, open the **Country & Currency Set Up** category, then select **Add Currency**.
+  </Step>
+  <Step title="Enter currency details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Currency Code\* | Yes | ISO currency code, for example USD. |
+    | Currency\* | Yes | Description or name of the currency. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the currency.
+  </Step>
+</Steps>
+
+## Modify Currency
+
+Use this tool to change the description of an existing currency. Only the description can be updated.
+
+<Steps>
+  <Step title="Navigate to Modify Currency">
+    In the admin portal menu, select **Modify Currency**.
+  </Step>
+  <Step title="Select and edit">
+    Select **Currency**\*, then click **Submit**. Update the description and click **Submit** again to save.
+  </Step>
+</Steps>
+
+## Country Currency Map
+
+Use this tool to map a country to its default currency.
+
+<Steps>
+  <Step title="Navigate to Country Currency Map">
+    In the admin portal menu, open the **Country & Currency Set Up** category, then select **Country Currency Map**.
+  </Step>
+  <Step title="Map country to currency">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Code\* | Yes | Select the country. |
+    | Currency Code\* | Yes | Select the currency for that country, for example United States to USD. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the mapping.
+  </Step>
+</Steps>
+
+### Modify Country Currency Map
+
+Select **GroupId**\*, then click **Submit**. A grid appears with **CountryCode**, **Country**, **CurrencyCode**, and **Currency**. Select the record to update and click **Submit**.
+
+## Country Currency SendMode
+
+Use this tool to associate send modes with a country-currency pair.
+
+<Steps>
+  <Step title="Navigate to Country Currency SendMode">
+    In the admin portal menu, select **Country Currency SendMode**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency\* | Yes | Select the country-currency pair. |
+    | SendMode Code\* | Yes | Select a send mode, such as online transfer, bank transfer, or cash pickup. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the association.
+  </Step>
+</Steps>
+
+### Modify Country Currency SendMode
+
+Select **GroupId**\*, then choose the **Country**. A grid appears with **CountryCode**, **CurrencyCode**, and **SendModeCode**. Select the record and click **Submit**.
+
+## Country Currency SendMode Program
+
+Use this tool to link business programs or products to a country-currency-sendmode combination.
+
+<Steps>
+  <Step title="Navigate to Country Currency SendMode Program">
+    In the admin portal menu, select **Country Currency SendMode Program**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency SendMode\* | Yes | Select the country-currency-sendmode combination. |
+    | Program Code\* | Yes | Select the business program or product code. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the link.
+  </Step>
+</Steps>
+
+## Country Currency Delivery Mode
+
+Use this tool to associate delivery modes with a country-currency pair.
+
+<Steps>
+  <Step title="Navigate to Country Currency Delivery Mode">
+    In the admin portal menu, select **Country Currency Delivery Mode**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency\* | Yes | Select the country-currency pair. |
+    | Delivery Mode Code\* | Yes | Select a delivery mode, such as bank account credit, cash pickup, or wallet transfer. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the association.
+  </Step>
+</Steps>

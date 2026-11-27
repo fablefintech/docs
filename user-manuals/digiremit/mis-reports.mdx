@@ -1,0 +1,190 @@
+---
+title: "MIS reports"
+sidebarTitle: "MIS reports"
+description: "Generate transaction-level and sender-level Management Information System reports in DigiRemit, including Transaction, 360, and Sender reports."
+keywords:
+  - "DigiRemit"
+  - "MIS"
+  - "reports"
+  - "transaction"
+  - "360 report"
+  - "sender"
+---
+
+The MIS Data Reports category in the DigiRemit admin portal provides Management Information System tools to query and export transaction data. You can run broad transaction searches, retrieve a complete 360-degree view of a single transaction, or pull sender-level records. All reports operate on live data and are typically used for operations, reconciliation, compliance, and analytics.
+
+## Transaction Report
+
+Use this tool to generate a detailed grid of transactions based on filtering criteria. The grid is wide and includes a large number of columns for operational and regulatory analysis.
+
+<Steps>
+  <Step title="Navigate to Transaction Report">
+    In the admin portal menu, open the **MIS Data Report** category, then select **Transaction Report**.
+  </Step>
+  <Step title="Enter report criteria">
+    Complete the fields on the screen:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Country\* | Yes | The sending country to filter by. |
+    | Status | No | Transaction status to filter by. |
+    | Send Mode Code | No | The send mode code to filter by. |
+    | Date From\* | Yes | Start date for the report range. |
+    | Date To\* | Yes | End date for the report range. |
+    | Check For Time Zone | No | Checkbox to include time zone considerations in the date filtering. |
+    | Check For Internal IP | No | Checkbox to restrict results to transactions originating from internal IP addresses. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to generate the report grid.
+  </Step>
+</Steps>
+
+The transaction grid includes the following columns:
+
+| Column | Description |
+| --- | --- |
+| FAMTN | System transaction reference number. |
+| UserId | ID of the user who initiated the transaction. |
+| SendLoginId | Login ID of the sender. |
+| SenderFullName | Full name of the sender. |
+| Send Country | Sending country. |
+| Bookingdate IND | Booking date in India time. |
+| Bookingdate_tz | Booking date with time zone. |
+| SendModeCode | Code for the send mode used. |
+| ProgramCode | Program code applied to the transaction. |
+| SendAmount | Amount sent by the sender. |
+| Remittance Amount | Actual remittance amount excluding the fee. |
+| Status | Transaction status, for example 101 (Transaction Booked). |
+| Sub Status | Sub-status of the transaction. |
+| ReceiverFullName | Full name of the receiver. |
+| ReceiverNickName | Nick name of the receiver. |
+| Delivery Mode Code | Code for the delivery mode. |
+| Amount Arrived Date | Date on which the amount arrived. |
+| Pay Date | Date on which the payment was made. |
+| Pay Amount | Amount paid out. |
+| Recv Currency | Receiving currency. |
+| ReceiverAmount | Amount received by the beneficiary. |
+| ReceiverCity | City of the receiver. |
+| ReceiverState | State of the receiver. |
+| ConversionRate | Conversion rate applied. |
+| Total Fee | Total fee charged. |
+| FircPurpose | FIRC purpose code. |
+| New Receiver | Flag indicating whether the receiver is new. |
+| New Corridor | Flag indicating whether the corridor is new. |
+| Marketing Ref | Marketing reference identifier. |
+| Page Referer | Page referer URL. |
+| IpAddress | IP address from which the transaction was initiated. |
+| Channel Id | Channel identifier. |
+| DOB | Date of birth of the sender. |
+| Citizenship | Citizenship of the sender. |
+| Bene Account Number | Beneficiary account number. |
+| Address | Address on record. |
+| Zip | Postal or ZIP code. |
+| Tel Number | Telephone number. |
+| Mobile Number | Mobile number. |
+| Purpose Code | Transaction purpose code. |
+| Sub Purpose Code | Sub-purpose code. |
+| Beneficiary Type | Type of beneficiary. |
+| Debit card response code | Response code from debit card processing. |
+| AVS match response | Address Verification Service match response. |
+| RBI Purpose Code | Reserve Bank of India purpose code. |
+| Refund Amount | Amount refunded. |
+| Refund Fee | Fee refunded. |
+| Total Refund Amount | Total refund amount. |
+
+## 360 Report
+
+Use this tool to retrieve a complete summary of a single transaction by its DigiRemit reference number. The report is organized into multiple sections that cover the full lifecycle of the transaction.
+
+<Steps>
+  <Step title="Navigate to 360 Report">
+    In the admin portal menu, open the **MIS Data Report** category, then select **360 Report**.
+  </Step>
+  <Step title="Enter the reference number">
+    Complete the field:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | RGTN\* | Yes | DigiRemit transaction reference number. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to load the complete summary.
+  </Step>
+</Steps>
+
+The 360 Report is divided into the following sections:
+
+<AccordionGroup>
+  <Accordion title="Transaction Details">
+    Core transaction data including amounts, currencies, send and receive country information, and booking details.
+  </Accordion>
+
+  <Accordion title="Transaction Status Details">
+    Current status and sub-status of the transaction, including status codes and timestamps.
+  </Accordion>
+
+  <Accordion title="Promo Details">
+    Any promotional codes, discounts, or offers applied to the transaction.
+  </Accordion>
+
+  <Accordion title="Nostro Amount Arrived Details">
+    Details about the nostro account credit and the amount arrival.
+  </Accordion>
+
+  <Accordion title="Transaction CIP Account Details">
+    Customer Identification Program (CIP) account details associated with the transaction.
+  </Accordion>
+
+  <Accordion title="Sender Transaction Details">
+    Sender-specific information including personal details, limits, and historical transaction data for the sender.
+  </Accordion>
+
+  <Accordion title="Transaction Technical Details">
+    Technical metadata such as IP address, geo-location, Internet Service Provider (ISP), and channel information.
+  </Accordion>
+
+  <Accordion title="Receiver Details">
+    Beneficiary information including name, address, account details, and delivery mode.
+  </Accordion>
+
+  <Accordion title="Risk Details">
+    Risk and compliance data including KYC Calling Time, SDN Check, Risk Score, Ext Party Check Report, Summary, and Purpose Declaration.
+  </Accordion>
+
+  <Accordion title="Transaction Status History Details">
+    Complete audit trail of all status changes the transaction has undergone.
+  </Accordion>
+
+  <Accordion title="Risk Status History Details">
+    Historical changes to the risk status and any risk-related actions taken.
+  </Accordion>
+
+  <Accordion title="Disbursement Trace Number History Details">
+    History of disbursement trace numbers used to track payouts through partner networks.
+  </Accordion>
+
+  <Accordion title="Transaction Notes">
+    Any manual notes or comments added to the transaction by operations or compliance users.
+  </Accordion>
+</AccordionGroup>
+
+## Sender Report
+
+Use this tool to generate a report of sender records filtered by login ID and report type.
+
+<Steps>
+  <Step title="Navigate to Sender Report">
+    In the admin portal menu, open the **MIS Data Report** category, then select **Sender Report**.
+  </Step>
+  <Step title="Enter criteria">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Login Id\* | Yes | Login ID of the sender. |
+    | Select Report Type\* | Yes | Type of report to generate, for example Transactions. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to display the sender records.
+  </Step>
+</Steps>

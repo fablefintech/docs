@@ -1,0 +1,216 @@
+---
+title: "Group corridor mapping"
+sidebarTitle: "Corridor mapping"
+description: "Define remittance corridors, processing partners, and delivery modes for groups in DigiRemit."
+keywords:
+  - "DigiRemit"
+  - "corridor"
+  - "group"
+  - "sending"
+  - "receiving"
+  - "partner"
+---
+
+The Group Corridor Mapping module defines which remittance corridors are available for each group. A corridor is a route from a sending country-currency to a receiving country-currency, together with the send modes, programs, delivery modes, and processing partners that apply. You must have already configured countries, currencies, send modes, and delivery modes in [Country and currency setup](/user-manuals/digiremit/country-currency-setup) before you can use the tools in this module.
+
+## Group Sending Country Currency
+
+Use this tool to assign a country-currency pair as a sending option for a group.
+
+<Steps>
+  <Step title="Navigate to Group Sending Country Currency">
+    In the admin portal menu, open the **Group Corridor Mapping** category, then select **Group Sending Country Currency**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Group\* | Yes | Select the business group, for example FAM-Family Remit. |
+    | Country Currency\* | Yes | Select the sending country-currency pair. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Sending Country Currency
+
+Select **GroupId**\*, then choose the **Country**. A grid appears with **Select**, **Group**, **Country**, **Currency**, and **Is Active**. Select the checkbox for the record you want to update and click **Submit**.
+
+## Group Receiving Country Currency
+
+Use this tool to assign a country-currency pair as a receiving option.
+
+<Steps>
+  <Step title="Navigate to Group Receiving Country Currency">
+    In the admin portal menu, select **Group Receiving Country Currency**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Receiving Country Currency\* | Yes | Select the receiving country-currency pair. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Receiving Country Currency
+
+Select **Group Id**\*, then choose the **Country**. A grid appears with columns including **Is Active**. Select the checkbox and click **Submit**.
+
+## Group Country Currency Send Mode
+
+Use this tool to assign a send mode to a group-country-currency combination.
+
+<Steps>
+  <Step title="Navigate to Group Country Currency Send Mode">
+    In the admin portal menu, select **Group Country Currency Send Mode**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency SendMode\* | Yes | Select the country-currency-sendmode combination. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Country Currency Send Mode
+
+Select **Group**\*, then choose the **Country**. A grid appears with **Group**, **Country**, **Currency**, **SendMode**, and **Is Active**. Select the checkbox and click **Submit**.
+
+## Group Country Currency SendMode Program
+
+Use this tool to assign a program to a group-country-currency-sendmode combination, with display and channel settings.
+
+<Steps>
+  <Step title="Navigate to Group Country Currency SendMode Program">
+    In the admin portal menu, select **Group Country Currency SendMode Program**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency SendMode Program\* | Yes | Select the country-currency-sendmode-program combination. |
+    | Program Name\* | Yes | Name of the program. |
+    | Display Order\* | Yes | Order in which the program appears. |
+    | Channel\* | Yes | Channel through which the program is offered. |
+    | Unique Identifier Type | No | Type of unique identifier for the program. |
+    | Unique Identifier Value | No | Value of the unique identifier. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Country Currency SendMode Program
+
+Select **Group**\*, then choose the **Country**. A grid appears with **ProgramName**, **Display Order**, **Channel Id**, **Is Active**, **Unique Identifier Type**, and **Unique Identifier Value**. Select the checkbox and click **Submit**.
+
+## Group Country Currency Delivery Mode
+
+Use this tool to assign a delivery mode to a group-country-currency combination.
+
+<Steps>
+  <Step title="Navigate to Group Country Currency Delivery Mode">
+    In the admin portal menu, select **Group Country Currency Delivery Mode**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency Delivery Mode\* | Yes | Select the country-currency-delivery mode combination. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Country Currency Delivery Mode
+
+Select **Group**\*, then choose the **Country** and **Products/Delivery Mode**. A grid appears with an **Is Active** column. Select the checkbox and click **Submit**.
+
+## Group Country Currency Receiving Country Currency
+
+Use this tool to define a corridor by mapping a sending country-currency to a receiving country-currency within a group.
+
+<Steps>
+  <Step title="Navigate to Group Country Currency Receiving Country Currency">
+    In the admin portal menu, select **Group Country Currency Receiving Country Currency**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Group Id\* | Yes | Select the business group. |
+    | Country Currency\* | Yes | Select the sending country-currency pair. |
+    | Receiving Country Currency\* | Yes | Select the receiving country-currency pair. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the corridor.
+  </Step>
+</Steps>
+
+### Modify Group Country Currency Receiving Country Currency
+
+Select **Group**\*, then choose the **Country**. A grid appears with **Group**, **sendCountryCode**, **sendCurrencyCode**, **recvCountryCode**, **recvCurrencyCode**, and **Is Active**. Select the checkbox and click **Submit**.
+
+## Add Processing Partner
+
+Use the **ADD DELIVERY PARTNER** screen to add payout agents, correspondent banks, and cash pickup locations to a group.
+
+<Steps>
+  <Step title="Navigate to Add Processing Partner">
+    In the admin portal menu, open the **Group Corridor Mapping** category, then select **Add Processing Partner**.
+  </Step>
+  <Step title="Enter partner details">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | Select the business group. |
+    | Processing Partner\* | Yes | Select the processing partner code. |
+    | Processing Partner Name\* | Yes | Enter the name of the processing partner. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the processing partner.
+  </Step>
+</Steps>
+
+### Modify Processing Partner
+
+This opens the **MODIFY SEND MODE** screen. Select **Group**\*, then select **Processing Partner**\*. Update **Processing Partner Description**\* and click **Submit**.
+
+## Group Country Currency Processing Partner
+
+Use the **ADD GROUP COUNTRY CURRENCY DELIVERY PARTNER** screen to assign a processing partner to a country-currency combination for a group.
+
+<Steps>
+  <Step title="Navigate to Group Country Currency Processing Partner">
+    In the admin portal menu, select **Group Country Currency Processing Partner**.
+  </Step>
+  <Step title="Select values">
+    Complete the fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency Processing Partner\* | Yes | Select the country-currency-processing partner combination. |
+  </Step>
+  <Step title="Submit">
+    Click **Submit** to save the assignment.
+  </Step>
+</Steps>
+
+### Modify Group Country Currency Processing Partner
+
+A grid appears with **Group**, **Country Currency**, **Delivery Mode Code**, **Processing Partner**, and **Is Active**. Select the checkbox and click **Submit**.

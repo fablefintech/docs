@@ -1,0 +1,111 @@
+---
+title: "DigiRemit admin portal"
+sidebarTitle: "Overview"
+description: "Introduction to the DigiRemit admin portal for country setup, corridor mapping, FX margins, and transaction management."
+keywords:
+  - "DigiRemit"
+  - "admin"
+  - "remittance"
+  - "overview"
+  - "portal"
+---
+
+DigiRemit is a white-label, multi-country, multi-currency cross-border remittance platform. The reference implementation described in this manual supports outward customer-to-customer (C2C) remittances originating from Canada to beneficiaries in supported destination countries. Depending on the corridor and partner arrangement, payout methods include bank account credit, mobile wallet, and cash pickup. This manual is intended for authorized administrators and operational users who configure and maintain the platform through the admin portal.
+
+<Tip>
+  If you are setting up DigiRemit for the first time, follow the recommended configuration order in [DigiRemit configuration sequence](/implementation/digiremit-configuration-sequence) to avoid missing dependencies between modules.
+</Tip>
+
+## Scope covered in this manual
+
+This manual covers the administrative modules you use to configure and operate DigiRemit:
+
+- **Country and currency setup**: define countries, currencies, send modes, programs, and delivery modes.
+- **Fee, FX, margin, tax, and service charge configuration**: set rates and limits that apply to transactions.
+- **Maker and checker functions**: create configuration drafts and approve them before they take effect.
+- **Group corridor configuration**: define which country, currency, and delivery combinations are available for remittance.
+- **MIS reports**: run Transaction, 360, and Sender reports.
+- **Purpose and group purpose**: set up transaction purpose codes.
+- **Role-based access and user management**: control which users can access which functions.
+- **Transaction-related masters**: maintain supporting reference data.
+- **Promo module**: configure promotional rules.
+
+## What is not covered
+
+This manual does not cover the following topics because they are documented separately:
+
+- Customer-facing application and user experience
+- Backend systems, database design, and API specifications
+- Customer onboarding flows
+- AML and KYC processing details
+- Partner operations and integration specifics
+
+For these topics, refer to the Functional Specification Document and the API Integration Guide.
+
+## Common conventions in the admin portal
+
+### Mandatory fields
+
+Fields marked with an asterisk (\*) are mandatory. You cannot submit the form unless all mandatory fields are filled.
+
+### Standard buttons and screens
+
+Most tools in the admin portal follow a consistent pattern:
+
+- **Submit**: validates the form and saves or processes the data.
+- **View**: lists existing records in a grid with a **Search** field, **First**, **Previous**, page numbers, **Next**, and **Last** pagination.
+- **Modify** or **Add**: switches the screen between add mode and modify mode.
+
+Screens are named in uppercase in the UI, such as the **ADD COUNTRY** screen and the **MODIFY COUNTRY** screen.
+
+### Maker-checker model
+
+Many configuration tools use a maker-checker model. When you create or modify a record in a maker tool, the configuration does not take effect immediately. A corresponding checker user must review the submission and approve it before the changes are applied. If the checker rejects the submission, it is not applied. This ensures that critical pricing, corridor, and limit settings receive a second review before going live.
+
+### Groups
+
+A group is a business grouping used to organize corridors and pricing. For example, **FAM-Family Remit** is a sample group ID. All corridor, pricing, and limit configurations are scoped to a group, so the same country pair can behave differently for different business lines.
+
+## Module reference
+
+<CardGroup>
+  <Card title="Account settings" icon="settings" href="/user-manuals/digiremit/account-settings">
+    Change passwords and manage customer account status.
+  </Card>
+
+  <Card title="Country and currency setup" icon="globe" href="/user-manuals/digiremit/country-currency-setup">
+    Configure country, state, city, currency, and send/delivery mode masters.
+  </Card>
+
+  <Card title="Group corridor mapping" icon="route" href="/user-manuals/digiremit/group-corridor-mapping">
+    Define corridors, send and receive countries, and processing partners.
+  </Card>
+
+  <Card title="FX margin maker" icon="arrow-left-right" href="/user-manuals/digiremit/fx-margin-maker">
+    Create FX rates, service charges, taxes, limits, and fee breakups.
+  </Card>
+
+  <Card title="FX margin checker" icon="shield-check" href="/user-manuals/digiremit/fx-margin-checker">
+    Review and approve submissions from the FX margin maker.
+  </Card>
+
+  <Card title="MIS reports" icon="file-text" href="/user-manuals/digiremit/mis-reports">
+    Generate Transaction, 360, and Sender reports.
+  </Card>
+
+  <Card title="Purpose master" icon="briefcase" href="/user-manuals/digiremit/purpose-master">
+    Maintain purpose codes and group purposes for transactions.
+  </Card>
+
+  <Card title="Transaction masters" icon="repeat" href="/user-manuals/digiremit/transaction-masters">
+    Manage transaction-related reference data.
+  </Card>
+
+  <Card title="Role function map" icon="users" href="/user-manuals/digiremit/role-function-map">
+    Assign roles and permissions to portal users.
+  </Card>
+
+  <Card title="Promo module" icon="landmark" href="/user-manuals/digiremit/promo-module">
+    Configure promotional rules and offers.
+  </Card>
+</CardGroup>

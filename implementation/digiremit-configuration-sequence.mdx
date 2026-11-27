@@ -1,0 +1,100 @@
+---
+title: "DigiRemit configuration sequence"
+sidebarTitle: "Config sequence"
+description: "Recommended order for configuring a new DigiRemit corridor in the admin portal, derived from dependencies in the admin manual."
+keywords:
+  - "DigiRemit"
+  - "configuration"
+  - "corridor"
+  - "admin portal"
+  - "setup sequence"
+---
+
+The DigiRemit admin portal contains interconnected masters and rules. Configuring them in the right order prevents validation errors and rework. This page presents the recommended sequence, derived from dependencies between the admin manual screens.
+
+<Steps>
+  <Step title="Roles, worksets, and users">
+    Create roles and map them to functions, then create users and assign worksets.
+
+    Manual: [Role-function map](/user-manuals/digiremit/role-function-map)
+  </Step>
+  <Step title="Country, state, city, and currency masters">
+    Define the base geography and currency reference data.
+
+    Manual: [Country and currency setup](/user-manuals/digiremit/country-currency-setup)
+  </Step>
+  <Step title="Country currency map">
+    Link countries to their supported currencies.
+
+    Manual: [Country and currency setup](/user-manuals/digiremit/country-currency-setup)
+  </Step>
+  <Step title="Country currency send mode, send mode program, and delivery mode">
+    Configure how money is sent and received for each country-currency pair.
+
+    Manual: [Group corridor mapping](/user-manuals/digiremit/group-corridor-mapping)
+  </Step>
+  <Step title="Group sending and receiving country currency">
+    Define which sending and receiving country-currency combinations are enabled for your group.
+
+    Manual: [Group corridor mapping](/user-manuals/digiremit/group-corridor-mapping)
+  </Step>
+  <Step title="Group send mode, send mode program, delivery mode, and sending to receiving currency mapping">
+    Map the detailed send and delivery options within the group corridor.
+
+    Manual: [Group corridor mapping](/user-manuals/digiremit/group-corridor-mapping)
+  </Step>
+  <Step title="Processing partner and group country currency processing partner">
+    Assign processing partners to the corridor and link them to the group country-currency configuration.
+
+    Manual: [Group corridor mapping](/user-manuals/digiremit/group-corridor-mapping)
+  </Step>
+  <Step title="Purposes, relationships, source of funds, and bank field map">
+    Set up transaction metadata, beneficiary relationships, source of funds options, and beneficiary bank field mappings.
+
+    Manual: [Purpose master](/user-manuals/digiremit/purpose-master) and [Transaction masters](/user-manuals/digiremit/transaction-masters)
+  </Step>
+  <Step title="FX maker: currency rate, fee, service charge, taxes, and limits">
+    Enter the pricing and limit rules for the corridor using the FX margin maker screen.
+
+    Manual: [FX margin maker](/user-manuals/digiremit/fx-margin-maker)
+  </Step>
+  <Step title="FX checker approvals">
+    Submit the FX rules for approval through the FX margin checker workflow. The corridor cannot transact at the new rates until the checker approves them.
+
+    Manual: [FX margin checker](/user-manuals/digiremit/fx-margin-checker)
+  </Step>
+  <Step title="Promos (optional)">
+    If marketing promotions apply, configure them after the base pricing is approved.
+
+    Manual: [Promo module](/user-manuals/digiremit/promo-module)
+  </Step>
+  <Step title="Verify with Transaction Report and 360 Report">
+    Run the Transaction Report and 360 Report to confirm that the corridor is correctly configured, rates are applied as expected, and sample transactions flow through all validation stages.
+
+    Manual: [MIS reports](/user-manuals/digiremit/mis-reports)
+  </Step>
+</Steps>
+
+## Example: Canada to Ghana bank deposit corridor
+
+This walkthrough shows how the sequence applies to a real corridor.
+
+| Step | Configuration | Value |
+| --- | --- | --- |
+| 1 | Roles and users | Operations, compliance, and finance roles created; users assigned |
+| 2 | Country master | Canada (sending), Ghana (receiving) |
+| 3 | Currency master | CAD (sending), GHS (receiving) |
+| 4 | Country currency map | Canada → CAD; Ghana → GHS |
+| 5 | Send mode program | Bank transfer (send), bank deposit (receive) |
+| 6 | Group sending and receiving country currency | Group **FAM-Family Remit** enables Canada (CAD) to Ghana (GHS) |
+| 7 | Group send mode, delivery mode, currency mapping | Bank transfer → bank deposit, CAD → GHS |
+| 8 | Processing partner | **FAMILYREMIT** assigned to group FAM-Family Remit for Canada-Ghana |
+| 9 | Purposes and bank field map | Family support purpose; beneficiary bank fields mapped |
+| 10 | FX maker | Rate, fee, service charge, taxes, and limits entered for CAD to GHS |
+| 11 | FX checker | FX rules approved by checker user |
+| 12 | Promos | Optional promo configured for first transaction |
+| 13 | Verification | Transaction Report and 360 Report confirm end-to-end flow |
+
+<Info>
+  Always verify with sample transactions before switching a corridor to active status for customer traffic.
+</Info>

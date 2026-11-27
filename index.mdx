@@ -1,71 +1,80 @@
 ---
-title: "Fable Fintech Developer Docs: Payments & Remittance"
+title: "Fable Fintech documentation"
 sidebarTitle: "Home"
-description: "Explore Fable Fintech APIs, SDKs, and guides for cross-border remittance, FX, and global payments — built for banks, exchange houses, and SMEs."
+description: "Product documentation for Fable Fintech platforms, release 27.1."
+keywords:
+  - "home"
+  - "overview"
+  - "fable"
+  - "documentation"
 ---
 
-Fable Fintech powers cross-border remittance and global payments for banks, exchange houses, and SMEs. Whether you're integrating DigiRemit for P2P transfers, DigiForex for bulk outbound processing, BizPay for SME business payments, or Ex-Core for a full MTO platform, this documentation guides you through every step — from your first API call to production deployment.
+Welcome to the Fable Fintech documentation portal. This site contains product guides, implementation references, user manuals, release notes, and developer resources for banks and financial institutions using Fable platforms.
+
+<Info>
+  You are reading documentation for release 27.1. Switch versions at any time using the version selector in the header.
+</Info>
+
+## Explore the portal
+
+<Columns cols={3}>
+  <Card title="Platform overview" icon="layers" href="/platform-overview">
+    Learn how Fable platforms power cross-border processing for banks.
+  </Card>
+
+  <Card title="User manuals" icon="book-open" href="/user-manuals/digiremit/overview">
+    Step-by-step guides for DigiRemit administration tools.
+  </Card>
+
+  <Card title="Implementation" icon="settings" href="/implementation/overview">
+    Deployment models, architecture, and configuration sequences.
+  </Card>
+
+  <Card title="Release notes" icon="file-text" href="/release-notes/27-1">
+    What is new, changed, and fixed in release 27.1.
+  </Card>
+
+  <Card title="Collaterals" icon="briefcase" href="/collaterals/company-overview">
+    Company overview, product briefs, and case studies.
+  </Card>
+
+  <Card title="Developer portal" icon="code" href="/developers/overview">
+    API references, SDKs, and integration guides for developers.
+  </Card>
+</Columns>
+
+## Products
 
 <CardGroup cols={2}>
-  <Card title="Quick Start" icon="rocket" href="/quickstart">
-    Make your first API call and process a test transaction in under 10 minutes.
+  <Card title="DigiRemit" icon="arrow-left-right" href="/products/digiremit">
+    Omni-channel retail P2P remittance platform for inward and outward flows, white-labelled in the client's own brand.
   </Card>
-  <Card title="API Reference" icon="code" href="/api-reference/overview">
-    Explore the full REST API — endpoints, parameters, and response schemas.
+
+  <Card title="LastMile" icon="route" href="/products/lastmile">
+    Unified inward remittance processing platform for SWIFT, Ripple, Stellar, APIs, and bulk file flows.
   </Card>
-  <Card title="Products" icon="grid-2" href="/introduction">
-    Learn about DigiRemit, DigiForex, BizPay, Ex-Core, and the full product suite.
+
+  <Card title="DigiForex" icon="globe" href="/products/digiforex">
+    Outward remittance and FX management for individual and corporate customers via SWIFT and approved aggregators.
   </Card>
-  <Card title="SDKs" icon="brackets-curly" href="/sdks/overview">
-    Get started with our JavaScript, Python, and Java client libraries.
+
+  <Card title="BizPay" icon="landmark" href="/products/bizpay">
+    Cross-border payments for businesses and individuals against small-value goods and services.
+  </Card>
+
+  <Card title="DigiBureau" icon="repeat" href="/products/digibureau">
+    API-first FX deal booking platform for banks to offer forex services to global partners and exchange houses.
+  </Card>
+
+  <Card title="Ex-Core" icon="briefcase" href="/products/ex-core">
+    Centralised platform for currency exchange and remittance companies across the Middle East, Southeast Asia, Europe, and North America.
+  </Card>
+
+  <Card title="AI Payment Router" icon="settings" href="/products/ai-payment-router">
+    AI-powered disbursement routing engine that selects the optimal payment channel per transaction.
+  </Card>
+
+  <Card title="Compliance as a Service" icon="shield-check" href="/products/compliance-as-a-service">
+    Single API to aggregate multiple third-party KYC and AML providers with rule-based risk scoring.
   </Card>
 </CardGroup>
-
-## What You Can Build
-
-Fable's platform supports multiple use cases across the cross-border payments landscape:
-
-<CardGroup cols={3}>
-  <Card title="P2P Remittance" icon="arrow-right-arrow-left" href="/products/digiremit">
-    Send and receive international transfers with full compliance and transparency.
-  </Card>
-  <Card title="Bulk Processing" icon="layer-group" href="/products/digiforex">
-    Handle high-volume outbound remittance across corridors and currencies.
-  </Card>
-  <Card title="Business Payments" icon="building" href="/products/bizpay">
-    Cross-border payables and receivables for SMEs — live in 15 days.
-  </Card>
-  <Card title="FX Deal Booking" icon="chart-line" href="/products/digibureau">
-    Book, manage, and utilize FX deals for individuals, corporates, and banks.
-  </Card>
-  <Card title="MTO Platform" icon="building-columns" href="/products/ex-core">
-    End-to-end orchestration of remittance operations for money transfer operators.
-  </Card>
-  <Card title="Exchange Houses" icon="store" href="/products/connectx">
-    Connect exchange houses to banking partners, corridors, and compliance tools.
-  </Card>
-  <Card title="Inbound Collections" icon="inbox" href="/products/lastmile">
-    Smart routing and pre-validation for bulk inbound remittance flows.
-  </Card>
-</CardGroup>
-
-## Get Started in 4 Steps
-
-<Steps>
-  <Step title="Request Access">
-    Contact Fable at [fablefintech.com](https://www.fablefintech.com/contact) to provision your sandbox environment and receive your API credentials.
-  </Step>
-  <Step title="Authenticate">
-    Use your API key in the `Authorization: Bearer <token>` header on every request. See the [Authentication guide](/authentication) for details.
-  </Step>
-  <Step title="Make Your First Call">
-    Follow the [Quick Start](/quickstart) to create a test transaction and verify your integration end-to-end.
-  </Step>
-  <Step title="Go Live">
-    Review compliance requirements, configure your corridors and channels, and switch to production credentials when ready.
-  </Step>
-</Steps>
-
-<Note>
-  All API requests must be made over HTTPS. Sandbox and production environments use separate credentials and base URLs.
-</Note>

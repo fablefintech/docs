@@ -1,0 +1,323 @@
+---
+title: "Promo module"
+sidebarTitle: "Promo module"
+description: "Configure promotions, promo codes, slab ranges, and country mappings in the DigiRemit Promo Module so customers receive benefits during remittance transactions."
+keywords:
+  - "promo"
+  - "promotion"
+  - "campaign"
+  - "discount"
+  - "cashback"
+  - "bonus"
+  - "slab"
+  - "DigiRemit"
+---
+
+The Promo Module in DigiRemit Admin lets you create and manage promotions that give customers benefits such as fee discounts, cashback, or bonus amounts during remittance transactions. You define promotions based on slab range, date, send country, and receive country so that only eligible customers and transactions qualify.
+
+## Add promo
+
+Use this tool to define a new promo code, set when and how it is used, and specify who can use it.
+
+<Steps>
+  <Step title="Open the Promo Module">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Add Promo**.
+  </Step>
+  <Step title="Fill the promo details">
+    Enter the required fields in the **ADD PROMO** screen.
+  </Step>
+  <Step title="Save or view">
+    Click **Submit** to save, or **View** to list existing promos.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| PromoName | Yes | Display name of the promotion. |
+| PromoCode | Yes | Unique code customers use to redeem the promotion. |
+| PromoDesc | Yes | Short description of the promotion. |
+| Comments | Yes | Additional internal notes about the promotion. |
+| Send CountryCurrency | Yes | Send country and currency combination, for example `CA-CAD`. |
+| Receive CountryCurrency | Yes | Receive country and currency combination. |
+| Start Date with Start Time | Yes | Date and time when the promotion becomes active. |
+| End Date with End Time | Yes | Date and time when the promotion expires. |
+| Slab-RangeDefine | Yes | Whether the promotion uses slab ranges for tiered benefits. |
+| Promo Beneficary Defined | Yes | Whether the promotion applies only to specific beneficiaries. |
+| RecvBankName Defined | Yes | Whether the promotion is restricted by receiving bank name. |
+| PromoMktRef Defined | Yes | Whether a marketing reference is required. |
+| isCountry Defined | Yes | Whether the promotion is restricted to mapped countries only. |
+| isLeads Defined | Yes | Whether the promotion is restricted to lead customers. |
+| Is Active | Yes | Whether the promotion is currently enabled. |
+
+### Buttons
+
+- **Submit**: Save the new promo.
+- **View**: Open the promo list with a search option.
+- **Modify**: Open an existing promo for editing.
+
+## Modify promo master
+
+Use this tool to extend validity, change discounts, or adjust conditions for an existing promotion.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Modify Promo Master**.
+  </Step>
+  <Step title="Select the promo">
+    Choose the promo you want to modify, then click **View** or **Submit** to load its details.
+  </Step>
+  <Step title="Update the fields">
+    Edit the applicable fields and click **Submit** to save changes.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select Promo | Yes | Existing promo to modify. |
+| PromoCode | Display | Read-only code of the selected promo. |
+| Promo Description | Yes | Updated description of the promotion. |
+| Comments | Yes | Internal comments. |
+| Send CountryCurrency | Yes | Updated send country and currency. |
+| Receive CountryCurrency | Yes | Updated receive country and currency. |
+| PromoEvent | Yes | Event that triggers the promo, for example **Booking**. |
+| Start Date/Time | Yes | New start date and time. |
+| End Date/Time | Yes | New end date and time. |
+| Range Defined | Yes | Whether slab ranges apply. |
+| Promo Beneficary Defined | Yes | Whether beneficiary restrictions apply. |
+| RecvBankName Defined | Yes | Whether receiving bank restrictions apply. |
+| PromoMktRef Defined | Yes | Whether marketing reference is required. |
+| Country Defined | Yes | Whether country mapping restrictions apply. |
+| Leads Defined | Yes | Whether lead customer restrictions apply. |
+| Is Active | Yes | Enable or disable the promotion. |
+
+### Buttons
+
+- **Add**: Return to the **ADD PROMO** screen to create a new promotion.
+- **Submit**: Save changes to the selected promo.
+
+<Info>
+  **Example**: promo code `FESTIVE10` with description `Festive season promotional offer`, send country-currency `CA-CAD`, valid from `01-09-2026` to `30-09-2026`.
+</Info>
+
+## Group promo
+
+Use this tool to link a promo to customer groups so you can control eligibility.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Group Promo**.
+  </Step>
+  <Step title="Select group and promo">
+    Choose a **Group** and a **Select Promo**, then click **Submit**.
+  </Step>
+  <Step title="Review and confirm mapping">
+    Review the displayed promo details, set **Is Active**, and click **Submit** to map the promo to the group.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Group | Yes | Customer group to link the promo to. |
+| Select Promo | Yes | Existing promo to link. |
+| Is Active | Yes | Enable or disable the group mapping. |
+
+After you submit the group and promo selection, the screen displays **Promo Name**, **Promo Code**, **Promo Description**, **Comments**, send and receive country and currency codes, **Promo Event**, **Start Date**, **End Date**, and **Promo Type** for review before you confirm the mapping.
+
+### Buttons
+
+- **Submit**: Link the promo to the selected group.
+
+## Promo details
+
+Use this tool to define rules applied on promo redemption. The screen is organized into four steps.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Promo Details**.
+  </Step>
+  <Step title="Fill all four steps">
+    Complete each step in order, then submit.
+  </Step>
+</Steps>
+
+### Step one: promo type and value
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Promo Type | Yes | Type of benefit the promo provides. |
+| flatPercFlag | Yes | Whether the value is a flat amount or a percentage. |
+| Value | Yes | Benefit value: `10` means 10%, `0.5` means 0.5%. |
+
+### Step two: applicability filters
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Is Send Mode Applicable | Yes | Whether send mode restrictions apply. |
+| Send Mode | No | Selected send mode when applicable. |
+| Program Code Applicable | Yes | Whether program code restrictions apply. |
+| Program Code | No | Selected program code when applicable. |
+| Delivery Mode Code Applicable | Yes | Whether delivery mode restrictions apply. |
+| Delivery Mode Code | No | Selected delivery mode when applicable. |
+| Is RoleId Applicable | Yes | Whether role restrictions apply. |
+| Role Id | No | Selected role when applicable. |
+| Is Category Applicable | Yes | Whether category restrictions apply. |
+| Category Id | No | Selected category when applicable. |
+| Is PayModeType Applicable | Yes | Whether pay mode type restrictions apply. |
+| PayMode Type | No | Selected pay mode type when applicable. |
+
+### Step three: date and amount thresholds
+
+| Field | Required | Description |
+| --- | --- | --- |
+| regStartDate | No | Start of customer registration date range. |
+| regEndDate | No | End of customer registration date range. |
+| TxnStartDate | No | Start of first transaction date range. |
+| TxnEndDate | No | End of first transaction date range. |
+| txnStartDate2 | No | Start of second transaction date range. |
+| txnEndDate2 | No | End of second transaction date range. |
+| Sum Amount | No | Minimum cumulative transaction amount required. |
+
+Each date pair has a **Clear Date** button to reset the values.
+
+### Step four: advanced limits
+
+| Field | Required | Description |
+| --- | --- | --- |
+| dobPromoApplicable | Yes | Whether date-of-birth based promo rules apply. |
+| Diff Between Reg And Txn Date | No | Maximum allowed days between registration and first transaction. |
+| nth Transaction | No | Which transaction number triggers the benefit, for example the 3rd transfer. |
+| Marketing Ref | No | Marketing reference code tied to the promo. |
+| Inventory Limit | Yes | Maximum total redemptions allowed: set to `-1` for infinite. |
+| nTimes | Yes | Maximum redemptions per customer: set to `-1` for infinite. |
+| Inventory Count (USED) | Display | Current number of redemptions used. |
+
+### Buttons
+
+- **Submit**: Save the promo detail rules.
+
+## Promo slab range
+
+Use this tool to define tiered benefits by transaction amount, as either a flat amount or a percentage.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Promo Slab Range**.
+  </Step>
+  <Step title="Define the range">
+    Enter the slab range details and click **Submit**.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select Promo Name | Yes | Promo to apply the slab range to. |
+| Range From | Yes | Minimum transaction amount for this slab. |
+| Range To | Yes | Maximum transaction amount for this slab. |
+| Value | Yes | Benefit value for this slab. |
+| Flat Percent Flag | Yes | Whether the value is flat or a percentage. |
+
+### Buttons
+
+- **Submit**: Save the slab range definition.
+
+<Note>
+  Remember to update the **comments** field in the **Modify Promo Master** tool whenever you define or change slab ranges, so the range definition is documented.
+</Note>
+
+## Promo country map
+
+Use this tool to restrict a promotion to specific send or receive countries.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Promo Country Map**.
+  </Step>
+  <Step title="Select filters">
+    Choose the **Group**, **Select Promo**, **Select Country Type**, and **Select Country**.
+  </Step>
+  <Step title="Map countries">
+    Move entries from **Select Countries** to **Selected Countries for Mapping** using the controls, then click **Submit**.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select Group | Yes | Customer group to scope the mapping. |
+| Select Promo | Yes | Promo to restrict by country. |
+| Select Country Type | Yes | Whether the restriction applies to send or receive countries. |
+| Select Country | Yes | Countries to include in the mapping. |
+
+### Mapping controls
+
+- `>` : Move the selected country to the mapping list.
+- `<` : Remove the selected country from the mapping list.
+- `>>` : Move all countries to the mapping list.
+- `<<` : Remove all countries from the mapping list.
+- `^` : Move the selected country up in order.
+- `v` : Move the selected country down in order.
+
+### Buttons
+
+- **Submit**: Save the country mapping.
+
+## Promo beneficiary upload
+
+Use this tool to bulk-apply a promotion to specific beneficiaries by uploading an Excel file with user IDs.
+
+<Steps>
+  <Step title="Open the tool">
+    In the DigiRemit Admin menu, click **Promo Module**, then select **Promo Beneficiary Upload**.
+  </Step>
+  <Step title="Fill the details">
+    Choose the promo, set the validity period, and select the Excel file.
+  </Step>
+  <Step title="Upload">
+    Click **Submit** to process the file.
+  </Step>
+</Steps>
+
+### Fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select PromoId | Yes | Promo to apply to the listed beneficiaries. |
+| Start Date/Time | Yes | Start of the promo validity for uploaded beneficiaries. |
+| End Date/Time | Yes | End of the promo validity for uploaded beneficiaries. |
+| Select File | Yes | Excel file containing beneficiary data. Use the **Choose File** button to browse. |
+
+### File format
+
+The uploaded Excel file must contain the following columns:
+
+| User Id | promoDesc | comments | isActive | nTimes |
+| --- | --- | --- | --- | --- |
+| 5900135633 | Enfield Association | As an added benefits on your first Transaction | YES | 2 |
+| 7825135479 | Enfield Association | As an added benefits on your first Transaction | YES | 3 |
+
+### Buttons
+
+- **Submit**: Upload the file and apply the promo to listed beneficiaries.
+
+## Map campaigns to promo settings
+
+<Info>
+  The following mappings are illustrative examples of how common campaign rules translate to specific fields and tools in the Promo Module.
+</Info>
+
+| Campaign goal | Promo Module setting |
+| --- | --- |
+| First 100 customers | Set **Inventory Limit** to `100` in **Promo Details**. |
+| Customers booking their 3rd transfer | Set **nth Transaction** to `3` in **Promo Details**. |
+| Transact within 7 days of registering | Set **Diff Between Reg And Txn Date** to `7` in **Promo Details**. |
+| Customers registering on a date | Set **regStartDate** and **regEndDate** in **Promo Details**. |
+| Transfers above an amount | Define the amount threshold in **Promo Slab Range**. |

@@ -1,0 +1,91 @@
+---
+title: "Integrations"
+sidebarTitle: "Integrations"
+description: "Collection, compliance, FX rates, delivery networks, core banking, and notification integrations supported by Fable platforms."
+keywords:
+  - "integrations"
+  - "collection"
+  - "compliance"
+  - "KYC"
+  - "AML"
+  - "SWIFT"
+  - "Ripple"
+  - "core banking"
+---
+
+Fable platforms connect to external partners and internal systems through a structured integration layer. This page lists the categories and named partners currently supported. New providers are added on request.
+
+## Collection
+
+Collection integrations capture funds from the sender before the cross-border leg begins.
+
+- **ACH and PAD** (North America)
+- **POLi** (Australia)
+- **Sofort** (UK and EU)
+- **AllDebit** (Singapore)
+- Payment gateways
+
+## Compliance, KYC, and AML
+
+The compliance layer verifies identity, screens against sanctions lists, and manages AML workflows.
+
+- **Trulioo**
+- **World Check**
+- **Dow Jones**
+- **Yodlee**
+- **Jumio**
+- **Veris**
+- **OFAC SDN**
+- **AMLOCK**
+- Bank's own compliance platform
+
+## FX rates
+
+FX rates can be sourced from internal treasury systems or external market data providers.
+
+- Bank treasury
+- **XE**
+- **Bloomberg**
+- **Refinitiv / Reuters**
+
+## Networks and delivery
+
+These integrations move funds across borders and deliver them to the beneficiary.
+
+- **SWIFT**
+- **Ripple**
+- **Stellar**
+- **Circle**
+- **Mastercard Move**
+- **TerraPay**
+- **MoneyGram**
+- Disbursement aggregators
+
+## Core banking system (CBS)
+
+Real-time balance and account validation checks are performed against the bank's core banking system. This ensures that debit instructions are valid before the transaction proceeds.
+
+## Notification channels
+
+Status updates and alerts are sent through multiple channels.
+
+- Email
+- SMS
+- WhatsApp
+
+Additional channels such as **USSD** and **WhatsApp banking** are supported (from the KCB proposal).
+
+## Partner migration approach (LastMile)
+
+When banks migrate existing partner relationships to LastMile, the integration approach minimises partner-side changes. Fable uses custom APIs where partners only update credentials, and global file mapping tools to standardise message formats without rebuilding partner interfaces.
+
+## Admin portal touchpoints
+
+Several integrations are configured directly in the DigiRemit admin portal.
+
+- **Processing partners** are mapped in the [group corridor mapping](/user-manuals/digiremit/group-corridor-mapping) screens.
+- **Beneficiary bank field mapping** is managed in the [transaction masters](/user-manuals/digiremit/transaction-masters) screens.
+
+<Note>
+  Detailed technical integration specifications, including API contracts, authentication flows, and message formats, are maintained in the developer portal. See [Developer overview](/developers/overview).
+</Note>

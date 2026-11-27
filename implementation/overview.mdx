@@ -1,0 +1,68 @@
+---
+title: "Implementation overview"
+sidebarTitle: "Overview"
+description: "How a Fable implementation fits together, from deployment model selection through configuration and go-live."
+keywords:
+  - "implementation"
+  - "deployment"
+  - "go-live"
+  - "configuration"
+  - "onboarding"
+---
+
+A Fable implementation is a structured process that moves from infrastructure choice to live transactions. This page describes the standard stages so your bank or fintech project team can plan and coordinate with Fable's delivery team.
+
+New instances and technical linkages are typically established in weeks rather than months. A DigiRemit go-live can be achieved in approximately 45 days (indicative timeline, subject to scope and integration complexity). After go-live, the platform remains fully configurable with minimal IT involvement: pricing, purposes, limits, and other operational parameters are adjusted through the admin portal without technology change requests.
+
+<Steps>
+  <Step title="Choose a deployment model">
+    Decide whether you want SaaS on Fable's infrastructure, a cloud deployment on Azure or AWS, or an on-premise installation. For details, see [Deployment models](/implementation/deployment-models).
+  </Step>
+  <Step title="Set up integrations">
+    Connect your collection channels (internet banking, payment gateways, ACH), compliance and KYC providers, FX rate sources, delivery networks (SWIFT, Ripple, TerraPay), and core banking system. For details, see [Integrations](/implementation/integrations).
+  </Step>
+  <Step title="Configure masters and corridors">
+    Use the DigiRemit admin portal to define countries, currencies, send modes, delivery modes, processing partners, and corridors. The recommended sequence is covered in [DigiRemit configuration sequence](/implementation/digiremit-configuration-sequence).
+  </Step>
+  <Step title="Configure pricing via maker-checker">
+    Set FX margins, fees, service charges, taxes, and transaction limits using the FX margin maker screen, then have them approved through the FX margin checker workflow.
+  </Step>
+  <Step title="Set roles and users">
+    Map roles to functions and create users with appropriate worksets so that operations, compliance, and finance teams have secure, segmented access. For details, see the [role-function map](/user-manuals/digiremit/role-function-map) in the user manual.
+  </Step>
+  <Step title="Go live">
+    Complete end-to-end testing, validate reporting outputs, and switch the corridor to active status.
+  </Step>
+</Steps>
+
+<Note>
+  Project phases, timelines, and RACI matrices are tailored to each implementation. Contact the Fable delivery team to confirm the specific plan for your deployment.
+</Note>
+
+## Explore the implementation guide
+
+<Columns cols={2}>
+  <Card title="Deployment models" icon="server" href="/implementation/deployment-models">
+    SaaS, cloud, on-premise, and multi-tenant Mass Deploy options.
+  </Card>
+
+  <Card title="Architecture" icon="layers" href="/implementation/architecture">
+    High-level system flow for DigiRemit and LastMile.
+  </Card>
+
+  <Card title="Multi-country orchestration" icon="globe" href="/implementation/multi-country-orchestration">
+    Hub-and-spoke model for group-wide and regional rollouts.
+  </Card>
+
+  <Card title="Integrations" icon="plug" href="/implementation/integrations">
+    Collection, compliance, rates, networks, and core banking connections.
+  </Card>
+
+  <Card title="DigiRemit configuration sequence" icon="settings" href="/implementation/digiremit-configuration-sequence">
+    Recommended order for configuring a new corridor in the admin portal.
+  </Card>
+
+  <Card title="DigiRemit user manual" icon="book-open" href="/user-manuals/digiremit/overview">
+    Step-by-step guides for each admin portal screen.
+  </Card>
+</Columns>

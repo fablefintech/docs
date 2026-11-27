@@ -1,0 +1,106 @@
+---
+title: "System architecture"
+sidebarTitle: "Architecture"
+description: "High-level architecture of DigiRemit and LastMile, showing data flow from sender to receiver."
+keywords:
+  - "architecture"
+  - "DigiRemit"
+  - "LastMile"
+  - "data flow"
+  - "security"
+---
+
+Fable platforms are modular systems that process cross-border transactions from initiation through settlement. This page describes the high-level architecture for DigiRemit (outward remittances) and LastMile (inward remittance disbursement).
+
+## DigiRemit architecture
+
+A typical DigiRemit transaction moves through the following stages.
+
+```mermaid
+flowchart LR
+    subgraph Sender["Sender"]
+        S["Customer"]
+    end
+
+    subgraph Channels["Access channels"]
+        C1[Internet]
+        C2[Phone]
+        C3[Branch]
+        C4[ATM]
+        C5[SMS]
+        C6[Mobile app]
+        C7[Web]
+    end
+
+    subgraph Collection["Funds collection"]
+        F1[Internet banking]
+        F2[Payment gateway pull]
+        F3[ACH pull/push]
+        F4[Debit/credit cards]
+        F5[Cash at counter]
+        F6[Mobile wallets]
+    end
+
+    subgraph Core["DigiRemit core"]
+        D1[FX conversion]
+        D2[Proprietary risk scoring]
+        D3[Volume velocity checks]
+        D4[Compliance & AML]
+        D5[Analytics]
+        D6[Customer service]
+        D7[MIS and regulatory reporting]
+    end
+
+    subgraph Databases["Databases"]
+        DB1[AML database]
+        DB2[CBS / core banking]
+    end
+
+    subgraph Delivery["Funds delivery"]
+        R1[Merchants]
+        R2[Hospitals]
+        R3[Travel companies]
+        R4[Account credit]
+        R5[Cash delivery]
+        R6[Cash pick-up]
+        R7[Mobile wallets]
+    end
+
+    subgraph Receiver["Receiver"]
+        R["Beneficiary"]
+    end
+
+    S --> Channels
+    Channels --> Collection
+    Collection --> Core
+    Core --> Databases
+    Core --> Delivery
+    Delivery --> Receiver
+```
+
+**Sender** initiates via **access channels** such as internet, phone, branch, ATM, SMS, mobile app, or web. **Funds collection** options include internet banking, payment gateway pull, ACH pull/push, debit and credit cards, cash at counter, and mobile wallets.
+
+The **DigiRemit core** processes each transaction through FX conversion, proprietary risk scoring, volume and velocity checks, compliance and AML screening, analytics, customer service tools, and MIS and regulatory reporting. The system references an AML database and the core banking system (CBS) for real-time holds and balance checks.
+
+**Funds delivery** reaches the beneficiary through merchants, hospitals, travel companies, account credit, cash delivery, cash pick-up, or mobile wallets.
+
+## LastMile architecture
+
+LastMile handles inward remittances from international networks and disburses funds locally.
+
+Inbound channels include SWIFT, API, Ripple, Stellar, and file upload from banks, exchange houses, and digital MTOs (money transfer operators).
+
+Core functions include:
+
+- Core banking integration for account posting
+- AML screening
+- Real-time validations
+- Partner onboarding
+- SWIFT message reading
+- Status notifications to senders and partners
+
+Disbursement channels include bank account credit, e-wallet top-up, and cash or card payout.
+
+## Security
+
+Fable Fintech Pvt. Ltd. is ISO 27001 certified. All platforms follow bank-grade security practices for data at rest and in transit.

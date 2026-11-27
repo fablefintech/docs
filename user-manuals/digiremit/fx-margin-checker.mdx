@@ -1,0 +1,153 @@
+---
+title: "FX margin checker"
+sidebarTitle: "FX margin checker"
+description: "Review and approve FX rate, fee, tax, and limit submissions from the maker in DigiRemit."
+keywords:
+  - "DigiRemit"
+  - "FX"
+  - "checker"
+  - "approve"
+  - "reject"
+  - "maker"
+---
+
+The FX Margin Checker reviews submissions created in the [FX margin maker](/user-manuals/digiremit/fx-margin-maker). A checker user must approve each submission before the configuration takes effect. If a submission is rejected, it is not applied. This page covers all checker tools in the module. Field definitions that are identical to the maker are not repeated here; refer to the maker page for detailed field descriptions.
+
+## General checker procedure
+
+All checker tools follow the same pattern. Use these steps for every tool in this module.
+
+<Steps>
+  <Step title="Navigate to the checker tool">
+    In the admin portal menu, open the **FX Margin Checker** category, then select the checker tool that matches the maker submission you need to review.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the mandatory criteria fields for that tool. These are listed in the per-tool sections below. Click **Submit** to load the pending records.
+  </Step>
+  <Step title="Review the grid">
+    Examine the grid columns. Each row shows the maker's proposed values. Compare them against your organization's policy and the corresponding maker configuration.
+  </Step>
+  <Step title="Approve or reject">
+    For each record, select the **Approve** or **Reject** checkbox as appropriate. You can approve or reject multiple records in one submission.
+  </Step>
+  <Step title="Submit the decision">
+    Click **Submit** to finalize your approvals and rejections. Approved records become active immediately. Rejected records remain inactive and can be corrected by the maker and resubmitted.
+  </Step>
+</Steps>
+
+## Group Currency Rate Checker
+
+Use this tool to review conversion rate slabs submitted by the maker.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Channel\* | Yes | The channel for which the rate applies. |
+| Send Country Currency\* | Yes | The sending country-currency pair. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. |
+| Delivery Partner Receive Mode\* | Yes | The delivery partner and receive mode. |
+
+### Grid columns
+
+The grid includes the same columns as the maker plus:
+
+| Column | Description |
+| --- | --- |
+| Approve | Select to approve the record. |
+| Reject | Select to reject the record. |
+| FAM Conversion Spread | FAM-level conversion spread. |
+| IS FAM Conversion Spread Applicable Flag | Whether the FAM conversion spread is applicable. |
+| Delivery Partner | The delivery partner. |
+| Receive Mode | The receive mode. |
+
+After selecting **Approve** or **Reject** for each row, click **Submit**.
+
+## Group Service Charge Break Up Checker
+
+Use this tool to review service charge submissions.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Country Currency\* | Yes | The sending country-currency pair. |
+| Country Currency Delivery Mode\* | Yes | The delivery mode for the country-currency pair. |
+
+### Grid columns
+
+The grid shows the same fields as the maker, with added **Approve** and **Reject** checkboxes. Review each row and select the appropriate action, then click **Submit**.
+
+## Group Service Tax Break Up Checker
+
+Use this tool to review service tax submissions.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Country Currency\* | Yes | The sending country-currency pair. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. |
+
+### Grid columns
+
+The grid shows the same fields as the maker. Select the checkbox on each row to choose **Approve** or **Reject**, then click **Submit**.
+
+## Group Fee Tax Break Up Checker
+
+Use this tool to review fee tax submissions.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Country Currency\* | Yes | The sending country-currency pair. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. Defaults to ALL. |
+
+### Grid columns
+
+The grid shows the same fields as the maker, including the fee tax flat/percentage flag (F for flat, P for percentage) and the applicability flags (Y/N). Review each row, select the appropriate action, then click **Submit**.
+
+## Group Country Wise Txn Limits Checker
+
+Use this tool to review transaction limit submissions.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Channel\* | Yes | The channel for which the limits apply. |
+| Country Currency Send Mode Program\* | Yes | The program for the send mode. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. |
+
+### Grid columns
+
+The grid includes the same limit fields as the maker plus:
+
+| Column | Description |
+| --- | --- |
+| Limit Type | Type of limit being applied. |
+| Limit Country Code | Country code for the limit. |
+| Limit Currency Code | Currency code for the limit. |
+| IS RiskLimit Applicable | Whether the risk limit is applicable. |
+
+Review each row, select **Approve** or **Reject**, then click **Submit**.
+
+## Group Fee Break Up Checker
+
+Use this tool to review transfer fee submissions.
+
+### Criteria fields
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Channel\* | Yes | The channel. |
+| Sender Country Currency\* | Yes | The sending country-currency pair. |
+| Country Currency Receiver Mode\* | Yes | The receiving mode. |
+| Delivery Partner\* | Yes | The delivery partner. |
+
+### Grid columns
+
+The grid shows the same fee fields as the maker, with **Approve** and **Reject** checkboxes. If no pending submissions exist for the selected criteria, the grid displays the message **No Group Fee Data Found**.
+
+Review each row, select the appropriate action, then click **Submit**.

@@ -1,0 +1,385 @@
+---
+title: "FX margin maker"
+sidebarTitle: "FX margin maker"
+description: "Create FX rates, service charges, taxes, limits, and fee breakups in DigiRemit using maker tools."
+keywords:
+  - "DigiRemit"
+  - "FX"
+  - "margin"
+  - "maker"
+  - "rate"
+  - "fee"
+  - "tax"
+  - "limit"
+---
+
+The FX Margin Maker configures fees, FX margins, transaction limits, and related pricing for a group. Submissions created in the maker tools do not take effect immediately. A corresponding checker user must approve them in the [FX margin checker](/user-manuals/digiremit/fx-margin-checker) before the configuration is applied. This page covers all maker tools in the module.
+
+## Group Currency Rate Maker
+
+Use this tool to define conversion rate slabs for a corridor.
+
+<Steps>
+  <Step title="Navigate to Group Currency Rate Maker">
+    In the admin portal menu, open the **FX Margin Maker** category, then select **Group Currency Rate Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Channel\* | Yes | The channel for which the rate applies. |
+    | Send Country Currency\* | Yes | The sending country-currency pair. |
+    | Receive Country Currency\* | Yes | The receiving country-currency pair. |
+    | Delivery Partner Delivery Mode\* | Yes | The delivery partner and delivery mode. |
+  </Step>
+  <Step title="Submit to view slabs">
+    Click **Submit**. A slab grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Select | Checkbox to select a slab. |
+    | Record Status | Status of the record, for example pending approval. |
+    | Role | Role to which the slab applies. |
+    | Range From | Minimum amount for this slab. Must be smaller than Range To. |
+    | Range To | Maximum amount for this slab. |
+    | Base Rate | Base conversion rate. |
+    | FX margin1 | First FX margin value. |
+    | Is FX Margin 1 applicable | Whether FX margin 1 is applicable. |
+    | FX margin2 | Second FX margin value. |
+    | Is FX Margin 2 applicable | Whether FX margin 2 is applicable. |
+    | Total spread | Sum of applicable spreads. |
+    | Flat Perc Flag | Indicates whether the margin is a flat amount or a percentage. |
+    | Group Conversion Spread | Conversion spread at the group level. |
+    | IS Group Conversion Spread Applicable | Whether the group conversion spread is applicable. |
+    | Conversion Spread | Conversion spread value. |
+    | IS Conversion Spread Applicable | Whether the conversion spread is applicable. |
+    | Total Conversion Spread | Sum of applicable conversion spreads. |
+    | Outward Flag | Flag for outward remittance. |
+    | Is Active | Whether the slab is active. |
+    | Rate Code | Code identifying the rate configuration. |
+    | Range Type | Type of range. |
+    | Min Range Type | Minimum range type. |
+    | Max Range Type | Maximum range type. |
+    | Card Rate | System-calculated as base rate minus total spread. |
+  </Step>
+  <Step title="Add or modify a slab">
+    Click **Add New Slab** to open the **DEFINE CONVERSION RATE SLABS** screen, or click **Modify Slab** to edit an existing slab. Use **View** to review the current list.
+  </Step>
+</Steps>
+
+### Add New Slab fields (DEFINE CONVERSION RATE SLABS)
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select Group\* | Yes | The business group. |
+| Channel\* | Yes | The channel. |
+| Country Currency SendMode Program\* | Yes | The program for the send mode. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. |
+| Processing Partner Delivery Mode\* | Yes | The delivery partner and delivery mode. |
+| Role Id\* | Yes | The role to which the slab applies. |
+| Range From\* | Yes | Minimum amount for the slab. |
+| Range To\* | Yes | Maximum amount for the slab. |
+| Conversion Rate\* | Yes | The conversion rate for the slab. |
+| FX margin1\* | Yes | First FX margin. |
+| IS FX margin1 Applicable\* | Yes | Whether FX margin 1 is applicable. |
+| FX margin2\* | Yes | Second FX margin. |
+| IS FXMargin2 Applicable\* | Yes | Whether FX margin 2 is applicable. |
+| Total Spread\* | Yes | Total spread value. |
+| Flat Percent Flag\* | Yes | Whether the spread is flat or a percentage. |
+| Group Conversion Spread\* | Yes | Group-level conversion spread. |
+| IS Group Conversion Spread Applicable | No | Whether the group conversion spread is applicable. |
+| Conversion Spread\* | Yes | Conversion spread value. |
+| IS Conversion Spread Applicable\* | Yes | Whether the conversion spread is applicable. |
+| Total Conversion Spread\* | Yes | Total conversion spread. |
+| Outward Flag\* | Yes | Outward remittance flag. |
+
+<CardRateCalculator />
+
+## Group Service Charge Break Up Maker
+
+Use this tool to define service charges for a corridor, split by group and customer portions.
+
+<Steps>
+  <Step title="Navigate to Group Service Charge Break Up Maker">
+    In the admin portal menu, select **Group Service Charge Break Up Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency\* | Yes | The sending country-currency pair. |
+    | Country Currency Delivery Mode\* | Yes | The delivery mode for the country-currency pair. |
+  </Step>
+  <Step title="Submit to view grid">
+    Click **Submit**. A grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Record Status | Status of the record. |
+    | Send Mode | Send mode for the charge. |
+    | Role | Role to which the charge applies. |
+    | Range From | Minimum amount for the slab. |
+    | Range To | Maximum amount for the slab. |
+    | Group Service Charge | Service charge borne by the group. |
+    | IS Group Svc Charge Applicable | Whether the group service charge is applicable. |
+    | Customer Service Charge | Service charge borne by the customer. |
+    | IS Customer Svc Charge Applicable | Whether the customer service charge is applicable. |
+    | Flat Perc Flag | Whether the charge is flat or a percentage. |
+    | Firc Fee | Foreign Inward Remittance Certificate fee. |
+    | Is Active | Whether the record is active. |
+  </Step>
+  <Step title="Add a new slab">
+    Click **Add New Slab** to open the **GROUP SERVICE CHARGE BREAKUP** screen.
+  </Step>
+</Steps>
+
+### Add New Slab fields (GROUP SERVICE CHARGE BREAKUP)
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Select Group\* | Yes | The business group. |
+| Country Currency\* | Yes | The sending country-currency pair. |
+| SendMode ProgramCode\* | Yes | The send mode program code. |
+| Country Currency Delivery Mode\* | Yes | The delivery mode. |
+| Role Id\* | Yes | The role to which the charge applies. |
+| Range From\* | Yes | Minimum amount for the slab. |
+| Range To | No | Maximum amount for the slab. |
+| Group Service Charge\* | Yes | Service charge borne by the group. |
+| IS Group Service Charge Applicable\* | Yes | Whether the group service charge is applicable. |
+| Customer Service Charge\* | Yes | Service charge borne by the customer. |
+| IS Customer Service Charge Applicable\* | Yes | Whether the customer service charge is applicable. |
+| Flat Percent Flag\* | Yes | Whether the charge is flat or a percentage. |
+| Firc Fee\* | Yes | Foreign Inward Remittance Certificate fee. |
+
+## Group Service Tax Break Up Maker
+
+Use this tool to define service tax slabs for a corridor.
+
+<Steps>
+  <Step title="Navigate to Group Service Tax Break Up Maker">
+    In the admin portal menu, select **Group Service Tax Break Up Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency\* | Yes | The sending country-currency pair. |
+    | Receive Country Currency\* | Yes | The receiving country-currency pair. |
+  </Step>
+  <Step title="Submit to view grid">
+    Click **Submit**. A grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Record Status | Status of the record. |
+    | Role | Role, for example RECV-RECEIVER. |
+    | Range From | Minimum amount for the slab. |
+    | Range To | Maximum amount for the slab. |
+    | Compound Type | Whether tax is compound (tax on tax) or simple. |
+    | Default Service Tax Flat | Default flat service tax amount. |
+    | Service Tax | Service tax value. |
+    | Service Tax Flat Percent Flag | Whether the service tax is flat or a percentage. |
+    | Other Cess 1 Tax | First additional cess tax value. |
+    | Other Cess 1 Tax flag | Whether Other Cess 1 is applicable. |
+    | Other Cess 2 Tax | Second additional cess tax value. |
+    | Other Cess 2 Tax flag | Whether Other Cess 2 is applicable. |
+    | Maximum Service Tax Allowed | Upper cap for service tax. |
+    | Maximum Service Tax Allowed Applicable | Whether the maximum cap is applicable. |
+    | Is Active | Whether the record is active. |
+  </Step>
+</Steps>
+
+<Info>
+  You can search the view by group ID, country, currency, and role ID to narrow results.
+</Info>
+
+## Group Fee Tax Break Up Maker
+
+Use this tool to define fee tax slabs for a corridor.
+
+<Steps>
+  <Step title="Navigate to Group Fee Tax Break Up Maker">
+    In the admin portal menu, select **Group Fee Tax Break Up Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Country Currency\* | Yes | The sending country-currency pair. |
+    | Select State | No | The state for which the tax applies. |
+    | Receive Country Currency\* | Yes | The receiving country-currency pair. Defaults to ALL. |
+  </Step>
+  <Step title="Submit to view grid">
+    Click **Submit**. A grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Group | Business group. |
+    | Record Status | Status of the record. |
+    | Send Country Code | Sending country code. |
+    | Send Currency Code | Sending currency code. |
+    | Receive Country Code | Receiving country code. |
+    | Receive Currency Code | Receiving currency code. |
+    | Role | Role to which the tax applies. |
+    | Range From | Minimum amount for the slab. |
+    | Range To | Maximum amount for the slab. |
+    | Compound Type | Whether tax is compound or simple. |
+    | Default Fee Tax Flat | Default flat fee tax amount. |
+    | Fee Tax | Fee tax value. |
+    | Fee Tax Flat Percent Flag | Whether the fee tax is flat (F) or a percentage (P). |
+    | Other Cess 1/2 Tax and flags | Additional cess taxes and applicability flags. |
+    | Maximum Fee Tax Allowed | Upper cap for fee tax. |
+    | Maximum Fee Tax Allowed Applicable | Whether the maximum cap is applicable. |
+    | Is Active | Whether the record is active. |
+  </Step>
+</Steps>
+
+## Group Country Wise Transaction Limits Maker
+
+Use this tool to set transaction amount and count limits for a corridor.
+
+<Steps>
+  <Step title="Navigate to Group Country Wise Transaction Limits Maker">
+    In the admin portal menu, select **Group Country Wise Transaction Limits Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Channel\* | Yes | The channel for which the limits apply. |
+    | Country Currency Send Mode Program\* | Yes | The program for the send mode. |
+    | Receive Country Currency\* | Yes | The receiving country-currency pair. |
+  </Step>
+  <Step title="Submit to view grid">
+    Click **Submit**. A grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Min. amount per Transaction | Minimum amount allowed per transaction. |
+    | Max. amount per transaction | Maximum amount allowed per transaction. |
+    | Max. daily amount | Maximum total amount allowed per day. |
+    | Max. daily transaction count | Maximum number of transactions allowed per day. |
+    | weekly | Weekly amount limit. |
+    | monthly | Monthly amount limit. |
+    | quarterly | Quarterly amount limit. |
+    | half yearly | Half-yearly amount limit. |
+    | annual | Annual amount limit. |
+    | Max. daily transaction count (weekly, monthly, quarterly, half yearly, annual transaction count) | Transaction count limits for the corresponding period. |
+    | Limit Tracking | Whether limits are tracked as **Combine** or **Individual**. |
+    | Is RiskLimit Applicable | Whether a risk limit applies. |
+  </Step>
+  <Step title="Add new limits">
+    Click **Add** to open the **GROUP COUNTRY WISE TRANSACTION LIMIT** screen.
+  </Step>
+</Steps>
+
+### Add fields (GROUP COUNTRY WISE TRANSACTION LIMIT)
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Channel\* | Yes | The channel. |
+| Country Currency SendMode Program\* | Yes | The program for the send mode. |
+| Limits Currency | No | Currency in which limits are expressed. |
+| Receive Country Currency\* | Yes | The receiving country-currency pair. |
+| Role Id\* | Yes | The role to which the limits apply. |
+| Min. amount per Transaction\* | Yes | Minimum amount per transaction. |
+| Max. amount per transaction\* | Yes | Maximum amount per transaction. |
+| Max. daily amount\* | Yes | Maximum total amount per day. |
+| Max. daily transaction count\* | Yes | Maximum number of transactions per day. |
+| weekly\* | Yes | Weekly amount limit. |
+| monthly\* | Yes | Monthly amount limit. |
+| quarterly\* | Yes | Quarterly amount limit. |
+| half yearly\* | Yes | Half-yearly amount limit. |
+| annual\* | Yes | Annual amount limit. |
+| Limit Tracking\* | Yes | Whether limits are tracked as **Combine** or **Individual**. |
+| Is RiskLimit Applicable\* | Yes | Whether a risk limit applies. |
+
+## Group Fee Break Up Maker
+
+Use this tool to define transfer fee slabs for a corridor.
+
+<Steps>
+  <Step title="Navigate to Group Fee Break Up Maker">
+    In the admin portal menu, select **Group Fee Break Up Maker**.
+  </Step>
+  <Step title="Enter search criteria">
+    Complete the criteria fields:
+
+    | Field | Required | Description |
+    | --- | --- | --- |
+    | Select Group\* | Yes | The business group. |
+    | Channel\* | Yes | The channel. |
+    | Sender Country Currency\* | Yes | The sending country-currency pair. |
+    | Country Currency Receiver Mode\* | Yes | The receiving mode. |
+    | Delivery Partner\* | Yes | The delivery partner. |
+  </Step>
+  <Step title="Submit to view grid">
+    Click **Submit**. A grid appears with the following columns:
+
+    | Column | Description |
+    | --- | --- |
+    | Role | Role to which the fee applies. |
+    | Range From | Minimum amount for the slab. |
+    | Range To | Maximum amount for the slab. |
+    | Transfer Fee1 | First transfer fee component. |
+    | Transfer Fee1 Applicable Flag | Whether Transfer Fee 1 is applicable. |
+    | Transfer Fee2 | Second transfer fee component. |
+    | Transfer Fee2 Applicable Flag | Whether Transfer Fee 2 is applicable. |
+    | Flat Perc Flag | Whether the fee is flat or a percentage. |
+    | Fee Type | How the fee is applied, for example Deduct or TopUp. |
+    | Is Active | Whether the record is active. |
+  </Step>
+  <Step title="Add a new slab">
+    Click **Add New Slab** to open the **GROUP FEE BREAK UP** screen.
+  </Step>
+</Steps>
+
+### Add New Slab fields (GROUP FEE BREAK UP)
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Channel\* | Yes | The channel. |
+| Country Currency SendMode Program\* | Yes | The program for the send mode. |
+| Country Currency Delivery Mode\* | Yes | The delivery mode. |
+| Country Currency Processing Partner\* | Yes | The processing partner. |
+| Role Id\* | Yes | The role, for example SEND-SENDER. |
+| Range From\* | Yes | Minimum amount for the slab. |
+| Range To\* | Yes | Maximum amount for the slab. |
+| Transfer Fee 1\* | Yes | First transfer fee component. |
+| Is Applicable\* | Yes | Whether Transfer Fee 1 is applicable. |
+| Transfer Fee 2\* | Yes | Second transfer fee component. |
+| Is Applicable\* | Yes | Whether Transfer Fee 2 is applicable. |
+| Flat Percent Flag\* | Yes | Whether the fee is flat or a percentage. |
+| Fee Type\* | Yes | How the fee is applied, for example Deduct or TopUp. |
+
+export const CardRateCalculator = () => {
+  const [baseRate, setBaseRate] = useState("");
+  const [totalSpread, setTotalSpread] = useState("");
+  const base = parseFloat(baseRate);
+  const spread = parseFloat(totalSpread);
+  const cardRate = !isNaN(base) && !isNaN(spread) ? (base - spread).toFixed(4) : "--";
+  return (
+    <div className="not-prose" style={{ border: "1px solid rgba(127,127,127,.25)", borderRadius: 12, padding: 16, display: "grid", gap: 12, maxWidth: 480 }}>
+      <div style={{ fontWeight: 600, fontSize: 16 }}>Card rate calculator</div>
+      <label style={{ display: "grid", gap: 4, fontSize: 14 }}>
+        Base rate
+        <input type="number" step="0.0001" value={baseRate} onChange={(e) => setBaseRate(e.target.value)} style={{ padding: "8px 10px", borderRadius: 8, border: "1px solid rgba(127,127,127,.35)", font: "inherit" }} />
+      </label>
+      <label style={{ display: "grid", gap: 4, fontSize: 14 }}>
+        Total spread
+        <input type="number" step="0.0001" value={totalSpread} onChange={(e) => setTotalSpread(e.target.value)} style={{ padding: "8px 10px", borderRadius: 8, border: "1px solid rgba(127,127,127,.35)", font: "inherit" }} />
+      </label>
+      <div style={{ fontSize: 14, fontWeight: 600 }}>
+        Card rate: {cardRate}
+      </div>
+      <div style={{ fontSize: 12, opacity: 0.7 }}>
+        The Card Rate is calculated as Base Rate minus Total Spread. The actual handling of flat versus percentage depends on the Flat Perc Flag; this calculator shows a flat subtraction as an illustration.
+      </div>
+    </div>
+  );
+};
