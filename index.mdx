@@ -1,76 +1,114 @@
 ---
 title: "Fable Fintech documentation"
 sidebarTitle: "Home"
-description: "Product documentation for Fable Fintech platforms, release 26.2."
+description: "Product, implementation, and developer documentation for the Fable Fintech cross-border payments platforms, release 26.2."
+mode: "wide"
 keywords:
   - "home"
   - "overview"
   - "fable"
   - "documentation"
+  - "cross-border payments"
+  - "remittance"
 ---
 
-Welcome to the Fable Fintech documentation portal. This site contains product guides, implementation references, user manuals, release notes, and developer resources for banks and financial institutions using Fable platforms.
+<div className="not-prose py-10 px-8 rounded-2xl border border-gray-200 dark:border-gray-800 bg-gradient-to-br from-[#0c244c] to-[#0d6efd] text-white">
+  <p className="text-sm font-semibold uppercase tracking-widest opacity-80">Release 26.2</p>
+  <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Cross-border payments infrastructure for banks</h1>
 
-<Info>
-  You are reading documentation for release 26.2. Switch versions at any time using the version selector in the header.
-</Info>
+  <p className="mt-4 max-w-3xl text-base leading-relaxed opacity-90">
+    Documentation for the Fable Fintech platforms that power inward and outward remittance, FX deal booking, business payments, and exchange house operations. Use this portal to evaluate, implement, operate, and integrate Fable products.
+  </p>
 
-## Explore the portal
+  <div className="mt-6 flex flex-wrap gap-3">
+    <a href="/platform-overview" className="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#0c244c] no-underline">Platform overview</a>
+    <a href="/implementation/overview" className="rounded-lg border border-white/60 px-4 py-2 text-sm font-semibold text-white no-underline">Implementation guides</a>
+  </div>
+</div>
 
-<Columns cols={3}>
-  <Card title="Platform overview" icon="layers" href="/platform-overview">
-    Learn how Fable platforms power cross-border processing for banks.
+## Start with your role
+
+<Columns cols={2}>
+  <Card title="Business and product teams" icon="briefcase" href="/platform-overview">
+    Understand the product suite, the remittance value chain, and the deployment options available to your institution.
   </Card>
 
-  <Card title="User manuals" icon="book-open" href="/user-manuals/digiremit/overview">
-    Step-by-step guides for DigiRemit administration tools.
+  <Card title="Implementation teams" icon="rocket" href="/implementation/overview">
+    Plan deployment, architecture, integrations, and the recommended configuration sequence for go-live.
   </Card>
 
-  <Card title="Implementation" icon="settings" href="/implementation/overview">
-    Deployment models, architecture, and configuration sequences.
+  <Card title="Operations and administrators" icon="book-open" href="/user-manuals/digiremit/overview">
+    Configure corridors, pricing, limits, users, and promotions in the DigiRemit admin portal.
   </Card>
 
-  <Card title="Release notes" icon="file-text" href="/release-notes/26-2">
-    What is new, changed, and fixed in release 26.2.
-  </Card>
-
-  <Card title="Developer portal" icon="code" href="/developers/overview">
-    API references, SDKs, and integration guides for developers.
+  <Card title="Developers" icon="code" href="/developers/overview">
+    Find API and SDK resources for integrating your channels and partners with Fable platforms.
   </Card>
 </Columns>
 
 ## Products
 
-<CardGroup cols={2}>
+### Retail and inward remittance
+
+<Columns cols={2}>
   <Card title="DigiRemit" icon="arrow-left-right" href="/products/digiremit">
-    Omni-channel retail P2P remittance platform for inward and outward flows, white-labelled in the client's own brand.
+    Omni-channel P2P remittance for inward and outward flows, delivered in your own brand.
   </Card>
 
   <Card title="LastMile" icon="route" href="/products/lastmile">
-    Unified inward remittance processing platform for SWIFT, Ripple, Stellar, APIs, and bulk file flows.
+    A single platform for inward flows from SWIFT, APIs, Ripple, Stellar, and bulk files.
   </Card>
+</Columns>
 
+### Outward, business, and FX
+
+<Columns cols={3}>
   <Card title="DigiForex" icon="globe" href="/products/digiforex">
-    Outward remittance and FX management for individual and corporate customers via SWIFT and approved aggregators.
+    Outward remittance for partner banks and institutions via SWIFT and aggregators.
   </Card>
 
   <Card title="BizPay" icon="landmark" href="/products/bizpay">
-    Cross-border payments for businesses and individuals against small-value goods and services.
+    Cross-border payments for individuals and SMEs, with invoice-based flows.
   </Card>
 
   <Card title="DigiBureau" icon="repeat" href="/products/digibureau">
-    API-first FX deal booking platform for banks to offer forex services to global partners and exchange houses.
+    API-first FX deal booking with single-window oversight of liquidity.
+  </Card>
+</Columns>
+
+### Exchange houses and platform services
+
+<Columns cols={3}>
+  <Card title="Ex-Core" icon="building-2" href="/products/ex-core">
+    Core operations platform for currency exchange and remittance companies.
   </Card>
 
-  <Card title="Ex-Core" icon="briefcase" href="/products/ex-core">
-    Centralised platform for currency exchange and remittance companies across the Middle East, Southeast Asia, Europe, and North America.
+  <Card title="AI Payment Router" icon="network" href="/products/ai-payment-router">
+    Selects the best disbursement route by cost, speed, and other objectives.
   </Card>
 
-  <Card title="AI Payment Router" icon="settings" href="/products/ai-payment-router">
-    AI-powered disbursement routing engine that selects the optimal payment channel per transaction.
+  <Card title="Compliance-as-a-Service" icon="shield-check" href="/products/compliance-as-a-service">
+    One API across multiple KYC and AML providers, with rule-based risk scoring.
+  </Card>
+</Columns>
+
+## Platform at a glance
+
+|  |  |
+| --- | --- |
+| **Security** | ISO 27001 certified, with application and infrastructure level security |
+| **Deployment** | SaaS, on cloud, on-premise, or multi-tenant Mass Deploy |
+| **Configuration** | Pricing, purposes, corridors, and limits configured without change requests |
+| **Controls** | Maker-checker approval for rates, fees, taxes, and transaction limits |
+
+## Stay current
+
+<Columns cols={2}>
+  <Card title="Release 26.2 notes" icon="clipboard-list" href="/release-notes/26-2">
+    New features, improvements, fixed issues, and known issues in the current release.
   </Card>
 
-  <Card title="Compliance as a Service" icon="shield-check" href="/products/compliance-as-a-service">
-    Single API to aggregate multiple third-party KYC and AML providers with rule-based risk scoring.
+  <Card title="Talk to Fable" icon="mail" href="https://www.fablefintech.com/contact">
+    Request a demo or contact the Fable Fintech team about your deployment.
   </Card>
-</CardGroup>
+</Columns>
