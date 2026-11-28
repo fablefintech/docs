@@ -29,7 +29,7 @@
   "navigation": {
     "versions": [
       {
-        "version": "27.1",
+        "version": "26.2",
         "default": true,
         "tabs": [
           {
@@ -81,7 +81,7 @@
             ]
           },
           {
-            "tab": "Implementation",
+            "tab": "Implementation guides",
             "icon": "rocket",
             "groups": [
               {
@@ -105,26 +105,7 @@
                 "group": "Release notes",
                 "pages": [
                   "release-notes/overview",
-                  "release-notes/27-1"
-                ]
-              }
-            ]
-          },
-          {
-            "tab": "Collaterals",
-            "icon": "folder-open",
-            "groups": [
-              {
-                "group": "Product collaterals",
-                "pages": [
-                  "collaterals/company-overview",
-                  "collaterals/digiremit-inward-brief"
-                ]
-              },
-              {
-                "group": "Case studies",
-                "pages": [
-                  "collaterals/case-studies/kcb-bank-kenya"
+                  "release-notes/26-2"
                 ]
               }
             ]
